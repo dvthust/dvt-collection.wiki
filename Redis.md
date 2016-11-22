@@ -1,0 +1,1 @@
+Redis on windows https://github.com/MSOpenTech/redis/releases
