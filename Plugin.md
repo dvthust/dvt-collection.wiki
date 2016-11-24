@@ -6,6 +6,7 @@
 ## CSS
 
 ## PHP
+*Laravel Shopping Cart : https://github.com/Crinsane/LaravelShoppingcart
 
 ## React
 
