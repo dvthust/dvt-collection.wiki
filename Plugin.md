@@ -3,6 +3,7 @@
 * jQuery-slimScroll https://github.com/rochal/jQuery-slimScroll
 * Bootstrap Toggle is a highly flexible Bootstrap plugin that converts checkboxes into toggles http://www.bootstraptoggle.com
 * PNotify https://github.com/sciactive/pnotify
+* ICheck https://github.com/fronteed/iCheck/
 
 ## CSS
 
