@@ -5,3 +5,9 @@
 ### Article
 * [Presentational and Container Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0#.70f5t3f9f)
 * [Container Components](https://medium.com/@learnreact/container-components-c0e67432e005#.21yk3cgvy)
+
+### EBOOK
+* [React In-depth: An exploration of UI development](https://developmentarc.gitbooks.io/react-indepth/content/patterns/higher_order_components.html)
+
+### React UI Component
+* [Office UI Fabric - bộ components cực chất dành cho React đến từ Microsoft](http://dev.office.com/fabric#/components/messagebar)
