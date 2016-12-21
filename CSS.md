@@ -1,1 +1,1 @@
-* [BEM - Block | Element | Modifier](https://en.bem.info/methodology/quick-start/)
+* [BEM - Block | Element | Modifier](http://getbem.com/introduction/)
