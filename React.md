@@ -6,6 +6,9 @@
 * [Presentational and Container Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0#.70f5t3f9f)
 * [Container Components](https://medium.com/@learnreact/container-components-c0e67432e005#.21yk3cgvy)
 
+##### React Router
+* [CSS-Trick : Leveling Up With React: React Router](https://css-tricks.com/learning-react-router/)
+
 ### EBOOK
 * [React In-depth: An exploration of UI development](https://developmentarc.gitbooks.io/react-indepth/content/patterns/higher_order_components.html)
 
@@ -18,8 +21,6 @@
 * [react-redux-starter-kit](https://github.com/davezuko/react-redux-starter-kit)
 * [react-redux-universal-hot-example](https://github.com/erikras/react-redux-universal-hot-example)
 * [react-boilerplate](https://github.com/mxstbr/react-boilerplate)
-
-
 
 
 
