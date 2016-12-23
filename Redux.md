@@ -1,2 +1,12 @@
 [Official redux wiki documentation by Dan Abramov](http://redux.js.org/) http://redux.js.org/
 * https://github.com/wesbos/Learn-Redux-Starter-Files
+* [Leveling Up with React: Redux](https://css-tricks.com/learning-react-redux/)
+
+* Redux offers a solution of storing all your application state in one place, called a "store".Components then "dispatch" state changes to the store, not directly to other components.
+* he only way to mutate the state is to emit an action, an object describing what happened.
+* The store object itself has a very small API with only four methods:
+1. store.dispatch(action)
+2. store.subscribe(listener)
+3. store.getState()
+4. replaceReducer(nextReducer)
+* Reducers are functions that you write which handle dispatched actions and can actually change the state.
