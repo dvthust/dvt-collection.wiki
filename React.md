@@ -12,7 +12,9 @@
 * [CSS-Trick : Leveling Up With React: React Router](https://css-tricks.com/learning-react-router/)
 * [React Router Tutorial](https://github.com/reactjs/react-router-tutorial)
 
-
+##### Presentational and Container Component
+* [Presentational and Container Components](https://css-tricks.com/learning-react-container-components/)
+* [Dan Abramov - Presentational and Container Components](https://www.hellochao.vn/)
 
 
 ### EBOOK
