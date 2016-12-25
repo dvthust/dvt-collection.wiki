@@ -6,6 +6,9 @@
 * ICheck https://github.com/fronteed/iCheck/
 * Jquery Confirm https://github.com/craftpip/jquery-confirm
 
+### Modal
+* [An accessible dialog window library for all humans. http://humaan.com/modaal/](https://github.com/humaan/Modaal)
+
 ## CSS
 
 ## PHP
