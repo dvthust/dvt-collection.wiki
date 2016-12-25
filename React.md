@@ -5,6 +5,7 @@
 ### Article
 * [Presentational and Container Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0#.70f5t3f9f)
 * [Container Components](https://medium.com/@learnreact/container-components-c0e67432e005#.21yk3cgvy)
+* [9 things every React.js beginner should know](https://camjackson.net/post/9-things-every-reactjs-beginner-should-know) => vietnamese translated : [8 điều React.js beginner nên biết](https://blog.duyetdev.com/2016/06/8-dieu-reactjs-beginner-nen-biet.html#.WF-8LLZ95HQ)
 
 ##### React Router
 * [ReactTraning-ReactRouter Official](https://github.com/ReactTraining/react-router)
