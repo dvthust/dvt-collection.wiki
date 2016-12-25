@@ -16,6 +16,9 @@
 * [Presentational and Container Components](https://css-tricks.com/learning-react-container-components/)
 * [Dan Abramov - Presentational and Container Components](https://www.hellochao.vn/)
 
+##### 
+* [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react)
+* [File and folder naming convention for React.js components](https://gist.github.com/koistya/d7a507438c741ee6adb5)
 
 ### EBOOK
 * [React In-depth: An exploration of UI development](https://developmentarc.gitbooks.io/react-indepth/content/patterns/higher_order_components.html)
