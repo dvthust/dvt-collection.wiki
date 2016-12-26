@@ -1,0 +1,1 @@
+* [Extract text from bundle into a file.](https://github.com/webpack/extract-text-webpack-plugin)
