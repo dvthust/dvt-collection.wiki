@@ -30,7 +30,7 @@
 * [A collection of components for React, base on bootstrap 4.0. http://lobos.github.io/react-ui/](https://github.com/Lobos/react-ui)
 
 ### React Boilerplate
-* [Find your perfect React starter project](http://bkitsoftware.com/shopping)
+* [Find your perfect React starter project](http://andrewhfarmer.com/starter-project/)
 * [react-redux-starter-kit](https://github.com/davezuko/react-redux-starter-kit)
 * [react-redux-universal-hot-example](https://github.com/erikras/react-redux-universal-hot-example)
 * [react-boilerplate](https://github.com/mxstbr/react-boilerplate)
