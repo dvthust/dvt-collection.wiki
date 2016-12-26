@@ -13,7 +13,8 @@
 
 ##### Redux Thunk
 * A thunk is a function that returns a function.
-
+* Redux Thunk middleware allows you to write action creators that return a function instead of an action.
+* A thunk is a function that wraps an expression to delay its evaluation.
 
 
 
