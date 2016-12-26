@@ -11,6 +11,9 @@
 4. replaceReducer(nextReducer)
 * Reducers are functions that you write which handle dispatched actions and can actually change the state.
 
+##### Middleware
+* Redux middleware is designed by creating functions that can be composed together before the main dispatch method is invoked 
+
 ##### Redux Thunk
 * [Thunk middleware for Redux](https://github.com/gaearon/redux-thunk)
 * A thunk is a function that returns a function.
