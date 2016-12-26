@@ -31,6 +31,7 @@
 
 ### React Boilerplate
 * [Find your perfect React starter project](http://andrewhfarmer.com/starter-project/)
+* [Create React apps with no build configuration.](https://github.com/facebookincubator/create-react-app)
 * [react-redux-starter-kit](https://github.com/davezuko/react-redux-starter-kit)
 * [react-redux-universal-hot-example](https://github.com/erikras/react-redux-universal-hot-example)
 * [react-boilerplate](https://github.com/mxstbr/react-boilerplate)
