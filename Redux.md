@@ -12,8 +12,10 @@
 * Reducers are functions that you write which handle dispatched actions and can actually change the state.
 
 ##### Middleware
+* [Redux Middleware](http://www.pshrmn.com/tutorials/react/redux-middleware/)
 * [ Understanding Redux Middleware](https://medium.com/@meagle/understanding-87566abcfb7a#.bnxg5n5jp)
 * Redux middleware is designed by creating functions that can be composed together before the main dispatch method is invoked 
+
 
 ##### Redux Thunk
 * [Thunk middleware for Redux](https://github.com/gaearon/redux-thunk)
