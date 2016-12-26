@@ -2,3 +2,6 @@
 => [You don't (may not) need Lodash/Underscore](https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore) : Lists of Javascript methods which you can use natively + Eslint Plugin
 
 * [**Axios** - Promise based HTTP client for the browser and node.js](https://github.com/mzabriskie/axios)
+
+##### Concept
+* Pure function : They must be pure functions—functions that return the exact same output for given inputs
