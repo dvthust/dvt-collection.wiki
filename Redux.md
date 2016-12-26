@@ -10,3 +10,15 @@
 3. store.getState()
 4. replaceReducer(nextReducer)
 * Reducers are functions that you write which handle dispatched actions and can actually change the state.
+
+##### Redux Thunk
+* A thunk is a function that returns a function.
+
+
+
+
+
+
+
+
+
