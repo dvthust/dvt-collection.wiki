@@ -12,6 +12,7 @@
 * Reducers are functions that you write which handle dispatched actions and can actually change the state.
 
 ##### Redux Thunk
+* [Thunk middleware for Redux](https://github.com/gaearon/redux-thunk)
 * A thunk is a function that returns a function.
 * Redux Thunk middleware allows you to write action creators that return a function instead of an action.
 * A thunk is a function that wraps an expression to delay its evaluation.
