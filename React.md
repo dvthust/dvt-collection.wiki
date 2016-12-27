@@ -36,7 +36,12 @@
 * [react-redux-universal-hot-example](https://github.com/erikras/react-redux-universal-hot-example)
 * [react-boilerplate](https://github.com/mxstbr/react-boilerplate)
 
+##### React admin template
+* [React SB Admin](http://startreact.com/themes/sb-admin-react/)
+* [React AdminLte ](https://github.com/booleanhunter/ReactJS-AdminLTE)
 
+### Plugins
+[React Chart - Reachart](https://github.com/recharts/recharts)
 
 
 
