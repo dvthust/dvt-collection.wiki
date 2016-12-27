@@ -1,3 +1,7 @@
+### Awesome React
+* [A collection of awesome things regarding React ecosystem.](https://github.com/enaqx/awesome-react#libraries)
+* [Catalog of React components / libraries](https://github.com/brillout/awesome-react-components)
+
 ### Tutorial
 * [React Tutorial: Build a ToDo App](https://github.com/michaelcheng429/react-tutorial-todos)
 * [Your guide to the (sometimes overwhelming!) React ecosystem.](https://github.com/petehunt/react-howto)
@@ -27,7 +31,10 @@
 
 ### React UI Component
 * [Office UI Fabric - bộ components cực chất dành cho React đến từ Microsoft](http://dev.office.com/fabric#/components/messagebar)
+1. [A Set of React Components that Implement Google's Material Design](http://www.material-ui.com/#/)
 * [A collection of components for React, base on bootstrap 4.0. http://lobos.github.io/react-ui/](https://github.com/Lobos/react-ui)
+* [Rebass v0.3.3 57 Configurable React Stateless Functional UI Components](http://jxnblk.com/rebass/demo/#checkout)
+
 
 ### React Boilerplate
 * [Find your perfect React starter project](http://andrewhfarmer.com/starter-project/)
