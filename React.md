@@ -30,6 +30,7 @@
 * [React In-depth: An exploration of UI development](https://developmentarc.gitbooks.io/react-indepth/content/patterns/higher_order_components.html)
 
 ### React UI Component
+* [Bootstrap 3 components built with React http://react-bootstrap.github.io/](https://github.com/react-bootstrap/react-bootstrap/)
 * [Office UI Fabric - bộ components cực chất dành cho React đến từ Microsoft](http://dev.office.com/fabric#/components/messagebar)
 1. [A Set of React Components that Implement Google's Material Design](http://www.material-ui.com/#/)
 * [A collection of components for React, base on bootstrap 4.0. http://lobos.github.io/react-ui/](https://github.com/Lobos/react-ui)
