@@ -37,8 +37,10 @@
 * [react-boilerplate](https://github.com/mxstbr/react-boilerplate)
 
 ##### React admin template
+* [[WIP] Dashboard admin template made with React.js, Redux, Babel etc.](https://github.com/vaclav-zeman/dashboard-react-template)
 * [React SB Admin](http://startreact.com/themes/sb-admin-react/)
 * [React AdminLte ](https://github.com/booleanhunter/ReactJS-AdminLTE)
+
 
 ### Plugins
 [React Chart - Reachart](https://github.com/recharts/recharts)
