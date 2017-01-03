@@ -52,6 +52,6 @@
 
 ### Plugins
 [React Chart - Reachart](https://github.com/recharts/recharts)
-
+[The best way to manage your form state in Redux.](https://github.com/erikras/redux-form/)
 
 
