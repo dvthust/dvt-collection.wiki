@@ -51,7 +51,7 @@
 
 
 ### Plugins
-[React Chart - Reachart](https://github.com/recharts/recharts)
-[The best way to manage your form state in Redux.](https://github.com/erikras/redux-form/)
+* [React Chart - Reachart](https://github.com/recharts/recharts)
+* [The best way to manage your form state in Redux.](https://github.com/erikras/redux-form/) -> https://medium.com/@rajaraodv/adding-a-robust-form-validation-to-react-redux-apps-616ca240c124#.4hq7d5bus
 
 
