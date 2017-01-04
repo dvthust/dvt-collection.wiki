@@ -28,6 +28,10 @@
 * [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react)
 * [File and folder naming convention for React.js components](https://gist.github.com/koistya/d7a507438c741ee6adb5)
 
+##### Jquery in React
+* [Using jQuery in React component (The ref’s way)](https://medium.com/@shuvohabib/using-jquery-in-react-component-the-refs-way-969de9aa651f#.ja7lmoar7)
+* [Using React and jQuery Together](http://tech.oyster.com/using-react-and-jquery-together/)
+
 ### EBOOK
 * [React In-depth: An exploration of UI development](https://developmentarc.gitbooks.io/react-indepth/content/patterns/higher_order_components.html)
 
