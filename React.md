@@ -7,6 +7,7 @@
 * [Your guide to the (sometimes overwhelming!) React ecosystem.](https://github.com/petehunt/react-howto)
 
 ### Article
+* [A Higher Order Component](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.ckothabhk)
 * [Securing React Redux Apps With JWT Tokens](https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0#.d4t49kjze)
 * [Presentational and Container Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0#.70f5t3f9f)
 * [Container Components](https://medium.com/@learnreact/container-components-c0e67432e005#.21yk3cgvy)
