@@ -1,3 +1,3 @@
 
 #### Tutorial
-* [AngularJS Tutorial](http://www.w3schools.com/angular/)
+* [AngularJS Tutorial - W3School](http://www.w3schools.com/angular/)
