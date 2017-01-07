@@ -1,3 +1,4 @@
 Laravel 
 
-[Learn how to reset your password from API in Laravel 5](http://learninglaravel.net/learn-how-to-reset-your-password-from-api-in-laravel-5)
+### Article
+[Learn how to reset your password from API in Laravel 5](http://blog.nasrulhazim.com/2017/01/reset-your-password-from-api/?utm_source=learninglaravel.net)
