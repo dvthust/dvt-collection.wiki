@@ -8,3 +8,4 @@
 
 #### Boilerplate
 * [An Angular Starter kit featuring Angular 2 and Angular 4](https://github.com/AngularClass/angular2-webpack-starter/)
+* [Angular 2 Universal starter kit by @AngularClass](https://github.com/angular/universal-starter/)
