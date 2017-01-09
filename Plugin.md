@@ -10,6 +10,7 @@
 * [An accessible dialog window library for all humans. http://humaan.com/modaal/](https://github.com/humaan/Modaal)
 
 ## CSS
+* [Animate.css](https://github.com/daneden/animate.css)
 
 ## PHP
 *Laravel Shopping Cart : https://github.com/Crinsane/LaravelShoppingcart
