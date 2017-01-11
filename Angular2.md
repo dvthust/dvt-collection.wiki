@@ -7,6 +7,9 @@
 * [A curated list of awesome Angular 2 and Angular 4 resources by @AngularClass](https://github.com/AngularClass/awesome-angular2)
 * [Angular 2 Best Practice](https://blog.budacode.com/2016/06/27/angular-2-best-practises/)
 
+##### Tutorial
+* [Angular 2 User Registration and Login Example & Tutorial](http://jasonwatmore.com/post/2016/09/29/angular-2-user-registration-and-login-example-tutorial#projectstructure)
+
 #### Boilerplate
 * [An Angular Starter kit featuring Angular 2 and Angular 4](https://github.com/AngularClass/angular2-webpack-starter/)
 * [Angular 2 Universal starter kit by @AngularClass](https://github.com/angular/universal-starter/)
