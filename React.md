@@ -5,7 +5,7 @@
 ### Tutorial
 * [React Tutorial: Build a ToDo App](https://github.com/michaelcheng429/react-tutorial-todos)
 * [Your guide to the (sometimes overwhelming!) React ecosystem.](https://github.com/petehunt/react-howto)
-[How to use Jquery in the React Ecosystem](https://medium.com/@superKalo/how-to-use-jquery-libraries-in-the-react-ecosystem-7dfeb1aafde0#.a956a6y1a)
+* [How to use Jquery in the React Ecosystem](https://medium.com/@superKalo/how-to-use-jquery-libraries-in-the-react-ecosystem-7dfeb1aafde0#.a956a6y1a)
 
 ### Article
 * * [User Management and Authentication for React](https://github.com/stormpath/stormpath-sdk-react)
