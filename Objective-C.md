@@ -3,4 +3,8 @@
 * [Objective C Tutorialpoint](https://www.tutorialspoint.com/objective_c/)
 * [Bộ tài liệu tự học lập trình iOS từ Cơ Bản – Chuyên Sâu](http://devpro.edu.vn/bo-tai-lieu-tu-hoc-lap-trinh-ios-tu-co-ban-chuyen-sau/)
 
+##### Tutorial
+* [Objective C Programming Tutorials](https://www.youtube.com/watch?v=1Xqn5IHbusA&list=PL640F44F1C97BA581)
+[Objective-C Tutorials](https://www.youtube.com/watch?v=ORyDm7J71Co&list=PL54515103C712A53D)
+
 [Programming with Objective-C Apple Documentation](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
