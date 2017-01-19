@@ -8,3 +8,7 @@
 [Objective-C Tutorials](https://www.youtube.com/watch?v=ORyDm7J71Co&list=PL54515103C712A53D)
 
 [Programming with Objective-C Apple Documentation](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
+
+##### Article
+* [Pointers in Objective-C](http://www.drdobbs.com/mobile/pointers-in-objective-c/225700236)
+[Pointers in Objective-C](http://www.drdobbs.com/mobile/pointers-in-objective-c/225700236?pgno=2)
