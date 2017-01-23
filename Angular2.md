@@ -9,6 +9,7 @@
 
 ##### Tutorial
 * [Angular 2 User Registration and Login Example & Tutorial](http://jasonwatmore.com/post/2016/09/29/angular-2-user-registration-and-login-example-tutorial#projectstructure)
+* [Angular 2 JWT Authentication Example & Tutorial](http://jasonwatmore.com/post/2016/08/16/angular-2-jwt-authentication-example-tutorial)
 
 #### Boilerplate
 * [An Angular Starter kit featuring Angular 2 and Angular 4](https://github.com/AngularClass/angular2-webpack-starter/)
