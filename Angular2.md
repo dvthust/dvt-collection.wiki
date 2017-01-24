@@ -3,6 +3,7 @@
 * [Angular Style Guide](https://github.com/toddmotto/angular-styleguide)
 
 ##### Article
+* [Rangle's Angular Training Book](https://angular-2-training-book.rangle.io/handout/modules/lazy-loading-module.html)
 * [Angular 2 Route Guards used in authorization: real life example](http://www.sparkbit.pl/angular-2-route-guards-real-life-example/)
 * [PROTECTING ROUTES USING GUARDS IN ANGULAR](https://blog.thoughtram.io/angular/2016/07/18/guards-in-angular-2.html)
 * [Integrating jQuery with Angular 2.0](http://www.syntaxsuccess.com/viewarticle/using-jquery-with-angular-2.0)
