@@ -10,6 +10,9 @@
 
 [Programming with Objective-C Apple Documentation](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
 
+http://laptrinhios.vn/
+http://laptrinhios.net.vn/bai-giang-tai-lieu/lap-trinh-ios/page/10/
+
 ##### Article
 * [Pointers in Objective-C](http://www.drdobbs.com/mobile/pointers-in-objective-c/225700236)
 [Pointers in Objective-C](http://www.drdobbs.com/mobile/pointers-in-objective-c/225700236?pgno=2)
