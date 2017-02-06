@@ -8,7 +8,7 @@
 * [Objective C Programming Tutorials](https://www.youtube.com/watch?v=1Xqn5IHbusA&list=PL640F44F1C97BA581)
 [Objective-C Tutorials](https://www.youtube.com/watch?v=ORyDm7J71Co&list=PL54515103C712A53D)
 
-[Programming with Objective-C Apple Documentation](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
+* [Programming with Objective-C Apple Documentation](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
 
 * http://laptrinhios.vn/
 * http://laptrinhios.net.vn/bai-giang-tai-lieu/lap-trinh-ios/page/10/
