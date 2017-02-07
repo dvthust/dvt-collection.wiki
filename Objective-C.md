@@ -9,6 +9,7 @@
 [Objective-C Tutorials](https://www.youtube.com/watch?v=ORyDm7J71Co&list=PL54515103C712A53D)
 
 * [Programming with Objective-C Apple Documentation](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
+* [iOS Human Interface Guidelines](https://developer.apple.com/ios/human-interface-guidelines/overview/design-principles/#//apple_ref/doc/uid/TP40006556-CH27-SW1)
 
 * http://laptrinhios.vn/
 * http://laptrinhios.net.vn/bai-giang-tai-lieu/lap-trinh-ios/page/10/
