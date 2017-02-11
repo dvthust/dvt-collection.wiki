@@ -6,9 +6,10 @@
 * PNotify https://github.com/sciactive/pnotify
 * ICheck https://github.com/fronteed/iCheck/
 * Jquery Confirm https://github.com/craftpip/jquery-confirm
+* Reveal CSS animation as you scroll down a page http://mynameismatthieu.com/WOW/
 
 ### Modal
-* [An accessible dialog window library for all humans. http://humaan.com/modaal/](https://github.com/humaan/Modaal)
+* [An accessible dialog window library for all humans. https://github.com/matthieua/WOW http://humaan.com/modaal/](https://github.com/humaan/Modaal)
 
 ## CSS
 * [Animate.css](https://github.com/daneden/animate.css)
