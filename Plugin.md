@@ -7,6 +7,7 @@
 * ICheck https://github.com/fronteed/iCheck/
 * Jquery Confirm https://github.com/craftpip/jquery-confirm
 * Reveal CSS animation as you scroll down a page http://mynameismatthieu.com/WOW/
+* [Rating plugin for jQuery.](https://github.com/gjunge/rateit.js)
 
 ### Modal
 * [An accessible dialog window library for all humans. https://github.com/matthieua/WOW http://humaan.com/modaal/](https://github.com/humaan/Modaal)
