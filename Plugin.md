@@ -15,7 +15,8 @@
 * [Animate.css](https://github.com/daneden/animate.css)
 
 ## PHP
-*Laravel Shopping Cart : https://github.com/Crinsane/LaravelShoppingcart
+* Laravel Shopping Cart : https://github.com/Crinsane/LaravelShoppingcart
+* A Laravel package for multilingual models https://github.com/dimsav/laravel-translatable - http://hocphp.info/laravel-framework-lam-website-da-ngon-ngu-voi-translatable/
 
 ## React
 
