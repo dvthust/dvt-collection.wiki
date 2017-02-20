@@ -6,3 +6,4 @@
 * [What is React Native? How does it work?](https://medium.com/@eduoshaun/what-is-react-native-how-does-it-work-e745ca1fae7b#.7fyaui6oi)
 * [React Native Express](http://www.reactnativeexpress.com/)
 * [30 days of React Native demos](https://github.com/fangwei716/30-days-of-react-native)
+* [Building the F8 2016 App ](http://makeitopen.com/tutorials/building-the-f8-app/planning/)
