@@ -12,3 +12,4 @@
 * [Customizable set of components for React Native applications](https://github.com/shoutem/ui)
 * [React Native Elements UI Toolkit](https://github.com/react-native-community/react-native-elements)
 * [Essential cross-platform UI components for React Native ](https://github.com/GeekyAnts/NativeBase)
+* [Những bài viết step by step dành cho các bạn mới học](https://www.facebook.com/notes/react-vi%E1%BB%87t-nam/react-native-nh%E1%BB%AFng-b%C3%A0i-vi%E1%BA%BFt-step-by-step-d%C3%A0nh-cho-c%C3%A1c-b%E1%BA%A1n-m%E1%BB%9Bi-h%E1%BB%8Dc/1772834179637935)
