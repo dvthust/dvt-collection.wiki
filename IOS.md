@@ -24,3 +24,16 @@
 
 ##### Coding Convention - Style Guide
 * [Style guide & coding conventions for Objective-C projects](https://github.com/github/objective-c-style-guide)
+
+### Library
+# Swift
+* [39 Open Source Swift UI Libraries For iOS App Development](https://medium.mybridge.co/39-open-source-swift-ui-libraries-for-ios-app-development-da1f8dc61a0f#.63o6z04wu)
+* [A simple and beautiful chart lib used in Piner and CoinsMan for iOS](https://github.com/kevinzhow/PNChart)
+* [CarbonKit is an open source iOS library that includes powerful and beauty UI components.](https://github.com/ermalkaleci/CarbonKit)
+* [A library to simplify iOS animations in Swift.](https://github.com/MengTo/Spring)
+* [Material design components for iOS written in Swift](https://github.com/nghialv/MaterialKit)
+* [An adaptive scrollable graph view for iOS to visualise simple discrete datasets. Written in Swift.](https://github.com/philackm/Scrollable-GraphView)
+* [A clean and lightweight progress HUD for your iOS and tvOS app.](https://github.com/SVProgressHUD/SVProgressHUD)
+*[Live animated Alert View for iOS written in Swift](https://github.com/codestergit/SweetAlert-iOS)
+
+
