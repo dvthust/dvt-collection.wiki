@@ -36,4 +36,12 @@
 * [A clean and lightweight progress HUD for your iOS and tvOS app.](https://github.com/SVProgressHUD/SVProgressHUD)
 *[Live animated Alert View for iOS written in Swift](https://github.com/codestergit/SweetAlert-iOS)
 
+### Awesome Swift
+* [Awesome](https://github.com/matteocrippa/awesome-swift)
+* [Awesome swift](https://github.com/Wolg/awesome-swift)
+
+### Documentation 
+* https://www.tutorialspoint.com/swift/ 
+* https://www.raywenderlich.com/category/swift
+
 
