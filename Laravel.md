@@ -4,3 +4,4 @@ Laravel
 * [Learn how to reset your password from API in Laravel 5](http://blog.nasrulhazim.com/2017/01/reset-your-password-from-api/?utm_source=learninglaravel.net)
 * [The simple guide to deploy Laravel 5 application on shared hosting](https://medium.com/laravel-news/the-simple-guide-to-deploy-laravel-5-application-on-shared-hosting-1a8d0aee923e#.f596b93jq)
 * [ The Vietnamese translation of the Official Laravel Documentation](https://github.com/petehouston/laravel-docs-vn)
+* [http://cheats.jesse-obrien.ca/#](Laravel 5 Cheat Sheet)
