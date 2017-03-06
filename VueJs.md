@@ -5,4 +5,7 @@
 * [Laravel VueJS](https://learninglaravel.net/topics/vuejs?page=3)
 
 ### Tutorial
+* https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O
+* http://felicianoprochera.com/simple-task-app-with-laravel-5-3-and-vuejs/
+* https://hackernoon.com/5-free-vuejs-tutorials-3caa8ff865e9#.psd7gwde8
 * https://laracasts.com/series/learn-vue-2-step-by-step/episodes/1
