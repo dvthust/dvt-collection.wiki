@@ -3,3 +3,6 @@
 
 ### Article
 * [Laravel VueJS](https://learninglaravel.net/topics/vuejs?page=3)
+
+### Tutorial
+* https://laracasts.com/series/learn-vue-2-step-by-step/episodes/1
