@@ -9,3 +9,6 @@
 * https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O
 * https://hackernoon.com/5-free-vuejs-tutorials-3caa8ff865e9#.psd7gwde8
 * https://laracasts.com/series/learn-vue-2-step-by-step/episodes/1
+
+### Tips & Tricks
+* [VueJs Cheat Sheet](https://dmytrish.net/lib/notes/vuejs.html)
