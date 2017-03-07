@@ -5,6 +5,7 @@
 * [Laravel VueJS](https://learninglaravel.net/topics/vuejs?page=3)
 
 ### Tutorial
+* [Social network in laravel 5.3 and vuejs 2.0](https://www.youtube.com/playlist?list=PLZAiN3wmUtzV1eI7mAxERQaE2LkyA5Nh6)
 * https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O
 * https://hackernoon.com/5-free-vuejs-tutorials-3caa8ff865e9#.psd7gwde8
 * https://laracasts.com/series/learn-vue-2-step-by-step/episodes/1
