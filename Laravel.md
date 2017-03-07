@@ -5,3 +5,4 @@ Laravel
 * [The simple guide to deploy Laravel 5 application on shared hosting](https://medium.com/laravel-news/the-simple-guide-to-deploy-laravel-5-application-on-shared-hosting-1a8d0aee923e#.f596b93jq)
 * [ The Vietnamese translation of the Official Laravel Documentation](https://github.com/petehouston/laravel-docs-vn)
 * [http://cheats.jesse-obrien.ca/#](Laravel 5 Cheat Sheet)
+* [MODULE HOÁ DỰ ÁN DÙNG LARAVEL](https://xivila.com/profile/tbson@gmail.com/blog/212/module-hoa-du-an-dung-laravel/)
