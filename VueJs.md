@@ -12,3 +12,4 @@
 
 ### Tips & Tricks
 * [VueJs Cheat Sheet](https://dmytrish.net/lib/notes/vuejs.html)
+* [Vuetable-2 - data table simplify!](https://github.com/ratiw/vuetable-2)
