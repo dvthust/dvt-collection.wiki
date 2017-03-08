@@ -6,4 +6,4 @@ Laravel
 * [ The Vietnamese translation of the Official Laravel Documentation](https://github.com/petehouston/laravel-docs-vn)
 * [http://cheats.jesse-obrien.ca/#](Laravel 5 Cheat Sheet)
 * [MODULE HOÁ DỰ ÁN DÙNG LARAVEL](https://xivila.com/profile/tbson@gmail.com/blog/212/module-hoa-du-an-dung-laravel/)
-[Add Laravel to Path on Mac OSX](https://threenine.co.uk/add-laravel-to-path-on-mac-osx/)
+* [Add Laravel to Path on Mac OSX](https://threenine.co.uk/add-laravel-to-path-on-mac-osx/)
