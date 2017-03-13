@@ -35,6 +35,7 @@
 * [An adaptive scrollable graph view for iOS to visualise simple discrete datasets. Written in Swift.](https://github.com/philackm/Scrollable-GraphView)
 * [A clean and lightweight progress HUD for your iOS and tvOS app.](https://github.com/SVProgressHUD/SVProgressHUD)
 *[Live animated Alert View for iOS written in Swift](https://github.com/codestergit/SweetAlert-iOS)
+* [iOS view controller, shows left and right views by pressing button or gesture](https://github.com/Friend-LGA/LGSideMenuController)
 
 ### Awesome Swift
 * [Awesome](https://github.com/matteocrippa/awesome-swift)
