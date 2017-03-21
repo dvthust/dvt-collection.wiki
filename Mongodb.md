@@ -1,0 +1,10 @@
+### Mongodb on AWS Server Note 👍 
+-- How do I access mongo shell? 
++ mongo -> error: Failed global initialization: BadValue Invalid or no user locale set. Please ensure LANG and/or LC_* environment variables are set correctly.
++ run this on your terminal "export LC_ALL=C"
+
+-- Mongodb shell
++ db : To display the database you are using
++ use <database> : To switch databases
++ show dbs : To list the available databases
++ db.getCollection("users").find(); ...
