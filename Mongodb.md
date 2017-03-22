@@ -8,3 +8,6 @@
 + use <database> : To switch databases
 + show dbs : To list the available databases
 + db.getCollection("users").find(); ...
+
+-- Connect server with pem file 👍 
++ http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html
