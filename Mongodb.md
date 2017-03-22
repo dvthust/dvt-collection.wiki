@@ -11,3 +11,5 @@
 
 -- Connect server with pem file 👍 
 + http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html
+
+-- [Log on AWS Server using PM2 logs](https://futurestud.io/tutorials/pm2-log-handling)
