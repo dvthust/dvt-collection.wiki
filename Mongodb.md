@@ -11,5 +11,6 @@
 
 -- Connect server with pem file 👍 
 + http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html
++ ssh -i /Users/admin/Downloads/gamesns.pem ec2-user@52.196.182.63
 
 -- [Log on AWS Server using PM2 logs](https://futurestud.io/tutorials/pm2-log-handling)
