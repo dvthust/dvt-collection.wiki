@@ -15,26 +15,4 @@
 
 -- [Log on AWS Server using PM2 logs](https://futurestud.io/tutorials/pm2-log-handling)
 
--- Complex Aggregate 
-var game_ids = [];
-
-db.getCollection('games').aggregate([
-    {
-      $lookup:
-        {
-          from: "users",
-          localField: "user_id",
-          foreignField: "_id",
-          as: "users_docs"
-        }
-   },
-   {
-      $match: { "users_docs": [] }
-   }
-]).forEach( function(myDoc) { 
-    game_ids.push(myDoc._id);
-} );
-
-db.getCollection('games').remove({_id:{$in: game_ids}});  
-
 
