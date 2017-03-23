@@ -4,3 +4,4 @@
 ### Express JS
 ##### Boilerplate 
 * [Hackathon Starter gets newbies up and running on Node.js](http://www.infoworld.com/article/3060693/javascript/hackathon-starter-gets-newbies-up-and-running-on-nodejs.html)
+* [Best Express Structure](https://www.terlici.com/2014/08/25/best-practices-express-structure.html)
