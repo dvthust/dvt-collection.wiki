@@ -37,6 +37,11 @@
 *[Live animated Alert View for iOS written in Swift](https://github.com/codestergit/SweetAlert-iOS)
 * [iOS view controller, shows left and right views by pressing button or gesture](https://github.com/Friend-LGA/LGSideMenuController)
 
+##### Third-party Networking
+* [Alamofire Elegant Networking in Swift](https://github.com/Alamofire)
+[AFNetworking A delightful iOS and OS X networking framework](https://github.com/AFNetworking)
+
+
 ### Awesome Swift
 * [Awesome](https://github.com/matteocrippa/awesome-swift)
 * [Awesome swift](https://github.com/Wolg/awesome-swift)
