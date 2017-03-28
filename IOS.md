@@ -58,3 +58,4 @@
 
 ### Auto Layout 
 * Khi xử lý auto layout constraint nên xử lý theo kiểu, từ trái sang phải, từ trên xuống dưới...
+* The number one rule for using Auto Layout is this: For each view you always need enough constraints to determine both its position and size.
