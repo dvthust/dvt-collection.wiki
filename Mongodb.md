@@ -2,10 +2,11 @@
 -- How do I access mongo shell? 
 + mongo -> error: Failed global initialization: BadValue Invalid or no user locale set. Please ensure LANG and/or LC_* environment variables are set correctly.
 + run this on your terminal "export LC_ALL=C"
--- mongodump & mongorestore
+##### mongodump & mongorestore
 + dump from server : mongodump --archive=echat.20173107.gz --gzip --db echat
 + restore from local : /Applications/mongodb/bin/mongorestore --gzip --archive=/Users/admin/Desktop/echat.20173107.gz --db echat
--- Mongodb shell
+
+##### Mongodb shell
 + db : To display the database you are using
 + use <database> : To switch databases
 + show dbs : To list the available databases
