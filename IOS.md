@@ -28,6 +28,8 @@
 * [AFNetworking A delightful iOS and OS X networking framework](https://github.com/AFNetworking)
 
 ### Library
+
+
 # Swift
 * [39 Open Source Swift UI Libraries For iOS App Development](https://medium.mybridge.co/39-open-source-swift-ui-libraries-for-ios-app-development-da1f8dc61a0f#.63o6z04wu)
 * [A simple and beautiful chart lib used in Piner and CoinsMan for iOS](https://github.com/kevinzhow/PNChart)
@@ -61,3 +63,6 @@
 ### Auto Layout 
 * Khi xử lý auto layout constraint nên xử lý theo kiểu, từ trái sang phải, từ trên xuống dưới...
 * The number one rule for using Auto Layout is this: For each view you always need enough constraints to determine both its position and size.
+
+### Tutorial
+* [Managing Data in iOS Apps with SQLite](https://www.sitepoint.com/managing-data-in-ios-apps-with-sqlite/)
