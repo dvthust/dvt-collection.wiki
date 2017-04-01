@@ -25,6 +25,7 @@
 
 ##### Coding Convention - Style Guide
 * [Style guide & coding conventions for Objective-C projects](https://github.com/github/objective-c-style-guide)
+* [AFNetworking A delightful iOS and OS X networking framework](https://github.com/AFNetworking)
 
 ### Library
 # Swift
@@ -40,7 +41,6 @@
 
 ##### Third-party Networking
 * [Alamofire Elegant Networking in Swift](https://github.com/Alamofire)
-* [AFNetworking A delightful iOS and OS X networking framework](https://github.com/AFNetworking)
 * [SQLite](https://github.com/stephencelis/SQLite.swift)
 
 
