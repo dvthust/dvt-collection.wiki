@@ -40,7 +40,8 @@
 
 ##### Third-party Networking
 * [Alamofire Elegant Networking in Swift](https://github.com/Alamofire)
-[AFNetworking A delightful iOS and OS X networking framework](https://github.com/AFNetworking)
+* [AFNetworking A delightful iOS and OS X networking framework](https://github.com/AFNetworking)
+* [SQLite](https://github.com/stephencelis/SQLite.swift)
 
 
 ### Awesome Swift
