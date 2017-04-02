@@ -25,10 +25,9 @@
 
 ##### Coding Convention - Style Guide
 * [Style guide & coding conventions for Objective-C projects](https://github.com/github/objective-c-style-guide)
-* [AFNetworking A delightful iOS and OS X networking framework](https://github.com/AFNetworking)
 
 ### Library
-
+* [AFNetworking A delightful iOS and OS X networking framework](https://github.com/AFNetworking)
 
 # Swift
 * [39 Open Source Swift UI Libraries For iOS App Development](https://medium.mybridge.co/39-open-source-swift-ui-libraries-for-ios-app-development-da1f8dc61a0f#.63o6z04wu)
@@ -40,6 +39,8 @@
 * [A clean and lightweight progress HUD for your iOS and tvOS app.](https://github.com/SVProgressHUD/SVProgressHUD)
 *[Live animated Alert View for iOS written in Swift](https://github.com/codestergit/SweetAlert-iOS)
 * [iOS view controller, shows left and right views by pressing button or gesture](https://github.com/Friend-LGA/LGSideMenuController)
+* [An adaptive scrollable graph view for iOS to visualise simple discrete datasets. Written in Swift.](https://github.com/philackm/Scrollable-GraphView)
+
 
 ##### Third-party Networking
 * [Alamofire Elegant Networking in Swift](https://github.com/Alamofire)
