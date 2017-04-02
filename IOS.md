@@ -40,7 +40,7 @@
 *[Live animated Alert View for iOS written in Swift](https://github.com/codestergit/SweetAlert-iOS)
 * [iOS view controller, shows left and right views by pressing button or gesture](https://github.com/Friend-LGA/LGSideMenuController)
 * [An adaptive scrollable graph view for iOS to visualise simple discrete datasets. Written in Swift.](https://github.com/philackm/Scrollable-GraphView)
-
+* [Kickstarter for iOS. Bring new ideas to life, anywhere. https://www.kickstarter.com/mobile](https://github.com/kickstarter/ios-oss)
 
 ##### Third-party Networking
 * [Alamofire Elegant Networking in Swift](https://github.com/Alamofire)
