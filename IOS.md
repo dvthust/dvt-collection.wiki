@@ -54,6 +54,7 @@
 ### Documentation 
 * https://www.tutorialspoint.com/swift/ 
 * https://www.raywenderlich.com/category/swift
+* https://github.com/allenwong/30DaysofSwift
 
 ### Xcode
 * [XcodeKeyboardShortcuts](http://swifteducation.github.io/assets/pdfs/XcodeKeyboardShortcuts.pdf)
