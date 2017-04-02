@@ -13,3 +13,8 @@ Laravel
 
 ### Library
 * [An easy to use Fractal wrapper built for Laravel applications](https://github.com/spatie/laravel-fractal)
+* [Laravel package to generate a UUID according to the RFC 4122 standard. Only support for version 1, 3, 4 and 5 UUID are built-in.](https://github.com/webpatser/laravel-uuid)
+* [PHP Image Manipulation](https://github.com/Intervention/image)
+[Laravel package to enable sending push notifications to devices](https://github.com/davibennun/laravel-push-notification)
+
+
