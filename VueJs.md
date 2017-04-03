@@ -3,7 +3,7 @@
 
 ### Article
 * [Laravel VueJS](https://learninglaravel.net/topics/vuejs?page=3)
-[Vue.js 2.2 Complete API Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
+* [Vue.js 2.2 Complete API Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 
 ### Tutorial
 * [Social network in laravel 5.3 and vuejs 2.0](https://www.youtube.com/playlist?list=PLZAiN3wmUtzV1eI7mAxERQaE2LkyA5Nh6)
