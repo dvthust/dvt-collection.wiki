@@ -66,6 +66,7 @@
 * [My Favorite Xcode 8 Shortcuts Part 3/3](https://medium.com/ios-geek-community/bobs-favorite-xcode-8-shortcuts-part-3-3-afd2bf590442#.f1l9s4i6w)
 
 ### Auto Layout 
+* [Auto Layout Guide Official Documentation Apple](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/AutolayoutPG/index.html#//apple_ref/doc/uid/TP40010853-CH7-SW1)
 * Khi xử lý auto layout constraint nên xử lý theo kiểu, từ trái sang phải, từ trên xuống dưới...
 * The number one rule for using Auto Layout is this: For each view you always need enough constraints to determine both its position and size.
 
