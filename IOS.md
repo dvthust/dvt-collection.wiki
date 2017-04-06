@@ -58,6 +58,7 @@
 * https://www.tutorialspoint.com/swift/ 
 * https://www.raywenderlich.com/category/swift
 * https://github.com/allenwong/30DaysofSwift
+* [Selection of projects accompanying the iOS8-Day-by-Day blog series http://www.shinobicontrols.com/iOS8DayByDay](https://github.com/shinobicontrols/iOS8-day-by-day)
 
 ### Xcode
 * [XcodeKeyboardShortcuts](http://swifteducation.github.io/assets/pdfs/XcodeKeyboardShortcuts.pdf)
