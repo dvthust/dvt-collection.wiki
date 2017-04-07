@@ -1,0 +1,2 @@
+- Edumall bảo mật clip cũng hay phết. Sử dụng jwplayer để chạy video .ts và gộp các file thành định dạng 1080_000xx.m3u8 (# EXT-X-KEY:METHOD=AES-128,URI="dd.mm.yyyy---lession-x_1080_.key",IV=xxxxxxxxxxxxxxxxxxxxx). Lại encode: gzip, deflate, sdch. Nhưng mà nói chung vẫn quá dễ dàng download.
+Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể convert thành file mp4.
