@@ -59,6 +59,8 @@
 * https://www.raywenderlich.com/category/swift
 * https://github.com/allenwong/30DaysofSwift
 * [Selection of projects accompanying the iOS8-Day-by-Day blog series http://www.shinobicontrols.com/iOS8DayByDay](https://github.com/shinobicontrols/iOS8-day-by-day)
+* [Good ideas for iOS development, by Futurice developers. http://www.futurice.com](https://github.com/futurice/ios-good-practices)
+* [The official Swift style guide for raywenderlich.com.](https://github.com/raywenderlich/swift-style-guide)
 
 ### Xcode
 * [XcodeKeyboardShortcuts](http://swifteducation.github.io/assets/pdfs/XcodeKeyboardShortcuts.pdf)
