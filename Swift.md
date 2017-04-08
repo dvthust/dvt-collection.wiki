@@ -18,6 +18,7 @@
 * [Simple JSON Object mapping written in Swift](https://github.com/Hearst-DD/ObjectMapper)
 * [A Swift Autolayout DSL for iOS & OS X http://snapkit.io](https://github.com/SnapKit/SnapKit)
 * [A lightweight, pure-Swift library for downloading and caching images from the web.](https://github.com/onevcat/Kingfisher)
+[Admob Integration tutorial](https://firebase.google.com/docs/admob/ios/quick-start)
 
 ### Awesome Swift
 * [Awesome](https://github.com/matteocrippa/awesome-swift)
