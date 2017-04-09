@@ -20,6 +20,8 @@
 * [A lightweight, pure-Swift library for downloading and caching images from the web.](https://github.com/onevcat/Kingfisher)
 [Admob Integration tutorial](https://firebase.google.com/docs/admob/ios/quick-start)
 
+* https://github.com/xmartlabs/XLPagerTabStrip
+
 ### Awesome Swift
 * [Awesome](https://github.com/matteocrippa/awesome-swift)
 * [Awesome swift](https://github.com/Wolg/awesome-swift)
