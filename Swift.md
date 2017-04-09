@@ -48,6 +48,7 @@
 
 ### Tutorial
 * [Managing Data in iOS Apps with SQLite](https://www.sitepoint.com/managing-data-in-ios-apps-with-sqlite/)
+* [Creating a Custom Tab Bar](https://github.com/codepath/ios_guides/wiki/Creating-a-Custom-Tab-Bar)
 
 ### Issues 
 * [What's the difference between the frame and the bounds?](http://stackoverflow.com/questions/1210047/cocoa-whats-the-difference-between-the-frame-and-the-bounds)
