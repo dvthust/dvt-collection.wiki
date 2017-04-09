@@ -49,6 +49,7 @@
 ### Tutorial
 * [Managing Data in iOS Apps with SQLite](https://www.sitepoint.com/managing-data-in-ios-apps-with-sqlite/)
 * [Creating a Custom Tab Bar](https://github.com/codepath/ios_guides/wiki/Creating-a-Custom-Tab-Bar)
+[iOS Tutorial: How to search for location and display results using Apple’s MapKit](https://www.thorntech.com/2016/01/how-to-search-for-location-using-apples-mapkit/)
 
 ### Issues 
 * [What's the difference between the frame and the bounds?](http://stackoverflow.com/questions/1210047/cocoa-whats-the-difference-between-the-frame-and-the-bounds)
