@@ -21,6 +21,7 @@
 [Admob Integration tutorial](https://firebase.google.com/docs/admob/ios/quick-start)
 
 * https://github.com/xmartlabs/XLPagerTabStrip
+* https://medium.com/michaeladeyeri/how-to-implement-android-like-tab-layouts-in-ios-using-swift-3-578516c3aa9
 
 ### Awesome Swift
 * [Awesome](https://github.com/matteocrippa/awesome-swift)
