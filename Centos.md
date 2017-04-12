@@ -6,3 +6,10 @@
 
 ### Issue
 * [Home How To GuideHow to Resolve Another app is currently holding the yum lock; waiting for it to exit… How to Resolve Another app is currently holding the yum lock; waiting for it to exit… ](http://www.ehowstuff.com/how-to-resolve-another-app-is-currently-holding-the-yum-lock-waiting-for-it-to-exit/)
+
+
+### pgsql
+* [How to Install PostgreSQL 9.4 on CentOS/RHEL 7/6/5 and Fedora 21/20/19](https://tecadmin.net/install-postgresql-on-centos-rhel-and-fedora/)
+* [How to upgrade postgresql 8.4 to 9.4](http://dba.stackexchange.com/questions/98144/how-to-upgrade-postgresql-8-4-to-9-4)[How To Install and Use PostgreSQL on CentOS 6](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-centos-6)
+* 
+
