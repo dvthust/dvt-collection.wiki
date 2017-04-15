@@ -5,6 +5,7 @@
 ##### mongodump & mongorestore
 + dump from server : mongodump --archive=echat.20173107.gz --gzip --db echat
 + restore from local : /Applications/mongodb/bin/mongorestore --gzip --archive=/Users/admin/Desktop/echat.20173107.gz --db echat
++ restore 1 bjson file: /Applications/mongodb/bin/mongorestore -d echat -c chat /Users/admin/Desktop/echat/chats.bson 
 
 ##### Mongodb shell
 + db : To display the database you are using
