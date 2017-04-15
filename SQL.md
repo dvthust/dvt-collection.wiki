@@ -3,3 +3,6 @@
 
 ### Issues
 * [http://hsqldb.org/doc/guide/sessions-chapt.html](Sessions and Transactions)
+
+### PgSQL
+* [Using regexps in PostgreSQL](http://blog.lerner.co.il/regexps-in-postgresql/)
