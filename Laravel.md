@@ -10,6 +10,7 @@ Laravel
 
 ### Tut
 * [Laravel 5 notification alert using bootstrap notify plugin example](http://itsolutionstuff.com/post/laravel-5-notification-alert-using-bootstrap-notify-plugin-exampleexample.html)
+* [An Introduction to Laravel Authorization Gates](https://laravel-news.com/authorization-gates?utm_medium=feed&utm_source=facebook.com&utm_campaign=Feed%3A+laravelnews)
 
 ### Library
 * [An easy to use Fractal wrapper built for Laravel applications](https://github.com/spatie/laravel-fractal)
