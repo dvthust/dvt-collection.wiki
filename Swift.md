@@ -50,6 +50,7 @@
 * [Managing Data in iOS Apps with SQLite](https://www.sitepoint.com/managing-data-in-ios-apps-with-sqlite/)
 * [Creating a Custom Tab Bar](https://github.com/codepath/ios_guides/wiki/Creating-a-Custom-Tab-Bar)
 [iOS Tutorial: How to search for location and display results using Apple’s MapKit](https://www.thorntech.com/2016/01/how-to-search-for-location-using-apples-mapkit/)
+* [Tìm hiểu về tích hợp quảng cáo AdMob của Google vào ứng dụng iOS](http://laptrinhx.com/topic/8718/tim-hieu-ve-tich-hop-quang-cao-admob-cua-google-vao-ung-dung-ios) 
 
 ### Issues 
 * [What's the difference between the frame and the bounds?](http://stackoverflow.com/questions/1210047/cocoa-whats-the-difference-between-the-frame-and-the-bounds)
