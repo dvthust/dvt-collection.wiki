@@ -11,8 +11,7 @@
 host    all             all             127.0.0.1/32            ident
 host all all 192.168.1.0/24 md5
 host all all 222.254.34.0/24 md5
-* Mở port để không bị chặn bởi firewall server: nano /etc/sysconfig/iptables
-service iptables restart
+* Mở port để không bị chặn bởi firewall server: nano /etc/sysconfig/iptables -> After that : service iptables restart
 
 ### pgsql
 * [How to Install PostgreSQL 9.4 on CentOS/RHEL 7/6/5 and Fedora 21/20/19](https://tecadmin.net/install-postgresql-on-centos-rhel-and-fedora/)
