@@ -7,10 +7,10 @@
 ### Issue
 * [Home How To GuideHow to Resolve Another app is currently holding the yum lock; waiting for it to exit… How to Resolve Another app is currently holding the yum lock; waiting for it to exit… ](http://www.ehowstuff.com/how-to-resolve-another-app-is-currently-holding-the-yum-lock-waiting-for-it-to-exit/)
 * var/lib/pgsql/9.4/data/pg_hba.conf: 
-# IPv4 local connections:
-host    all             all             127.0.0.1/32            ident
-host all all 192.168.1.0/24 md5
-host all all 222.254.34.0/24 md5
+IPv4 local connections:
+* host    all             all             127.0.0.1/32            ident
+* host all all 192.168.1.0/24 md5
+* host all all 222.254.34.0/24 md5
 * Mở port để không bị chặn bởi firewall server: nano /etc/sysconfig/iptables -> After that : service iptables restart
 
 ### pgsql
