@@ -6,3 +6,5 @@
 
 ### PgSQL
 * [Using regexps in PostgreSQL](http://blog.lerner.co.il/regexps-in-postgresql/)
+#### Note
+* Fix auto increase id duplicate : SELECT setval('collection_records_id_seq', (SELECT MAX(id) FROM collection_records)+1);
