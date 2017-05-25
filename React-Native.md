@@ -1,5 +1,6 @@
 * [Awesome React Native](https://github.com/jondot/awesome-react-native)
 [Example App](https://rnplay.org/apps/picks)
+* [https://github.com/ReactNativeNews/React-Native-Apps](https://github.com/ReactNativeNews/React-Native-Apps)
 
 #### Article
 * [Learning Path React Native](https://medium.com/@sibelius/learning-path-react-native-5a97e9ce8c52#.eqco2hwfl)
