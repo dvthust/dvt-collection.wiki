@@ -13,4 +13,5 @@
 
 ### Tips & Tricks
 * [VueJs Cheat Sheet](https://dmytrish.net/lib/notes/vuejs.html)
+* [Vuejs Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 * [Vuetable-2 - data table simplify!](https://github.com/ratiw/vuetable-2)
