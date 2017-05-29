@@ -1,5 +1,6 @@
 ###Library
 * [Rinvex Country is a simple and lightweight package for retrieving country details with flexibility.](https://github.com/rinvex/country)
+* [Mobile_Detect is a lightweight PHP class for detecting mobile devices (including tablets)](https://github.com/serbanghita/Mobile-Detect)
 
 
 ### Article
