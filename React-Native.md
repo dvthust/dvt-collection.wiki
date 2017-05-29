@@ -9,6 +9,7 @@
 * [React Native Express](http://www.reactnativeexpress.com/)
 * [30 days of React Native demos](https://github.com/fangwei716/30-days-of-react-native)
 * [Building the F8 2016 App ](http://makeitopen.com/tutorials/building-the-f8-app/planning/)
+* [Redux, React Navigation, and React Native](https://developerlife.com/2017/05/25/redux-react-navigation-and-react-native/)
 
 #### Resource
 * [Customizable set of components for React Native applications](https://github.com/shoutem/ui)
