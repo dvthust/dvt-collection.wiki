@@ -4,3 +4,4 @@
 * [CakePHP 3.x Helpers for Bootstrap 3 ](https://github.com/Holt59/cakephp3-bootstrap-helpers)
 * [CakePHP3: Easy model searching](https://github.com/FriendsOfCake/search)
 * [CakePHP3: A view class for generating CSV](https://github.com/FriendsOfCake/cakephp-csvview)
+* [Debug Toolbar for CakePHP applications.](https://github.com/cakephp/debug_kit)
