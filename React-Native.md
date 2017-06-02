@@ -3,6 +3,7 @@
 * [https://github.com/ReactNativeNews/React-Native-Apps](https://github.com/ReactNativeNews/React-Native-Apps)
 * [IOS APPLICATIONS BUILT WITH REACT NATIVE](http://www.reactnative.com/built-with-react-native/)
 * [https://github.com/GeekyAnts/NativeBase](https://github.com/GeekyAnts/NativeBase)
+* [Easy React Native Layout & Grid for the Dumb](https://github.com/GeekyAnts/react-native-easy-grid)
 
 #### Article
 * [Learning Path React Native](https://medium.com/@sibelius/learning-path-react-native-5a97e9ce8c52#.eqco2hwfl)
