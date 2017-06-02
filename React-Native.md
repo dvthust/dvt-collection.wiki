@@ -5,6 +5,7 @@
 * [https://github.com/GeekyAnts/NativeBase](https://github.com/GeekyAnts/NativeBase)
 * [Easy React Native Layout & Grid for the Dumb](https://github.com/GeekyAnts/react-native-easy-grid)
 * [React Native Router based on new React Native Navigation API](https://github.com/aksonov/react-native-router-flux)
+* [A Higher Order Component using react-redux to keep form state in a Redux store http://redux-form.com](https://github.com/erikras/redux-form/)
 
 #### Article
 * [Learning Path React Native](https://medium.com/@sibelius/learning-path-react-native-5a97e9ce8c52#.eqco2hwfl)
