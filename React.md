@@ -26,6 +26,7 @@
 ##### Presentational and Container Component
 * [Presentational and Container Components](https://css-tricks.com/learning-react-container-components/)
 * [Dan Abramov - Presentational and Container Components](https://www.hellochao.vn/)
+* [React.js Conf 2015 - Making your app fast with high-performance components](https://www.youtube.com/watch?v=KYzlpRvWZ6c&t=1351)
 
 ##### React Coding Style Guide
 * [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react)
