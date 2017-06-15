@@ -1,6 +1,9 @@
+### Resource
 [Official redux wiki documentation by Dan Abramov](http://redux.js.org/) http://redux.js.org/
 * https://github.com/wesbos/Learn-Redux-Starter-Files
 * [Leveling Up with React: Redux](https://css-tricks.com/learning-react-redux/)
+* [Curated tutorial and resource links I've collected on React, Redux, ES6, and more](https://github.com/markerikson/react-redux-links)
+* [A categorized list of Redux-related addons, libraries, and utilities](https://github.com/markerikson/redux-ecosystem-links)
 
 * Redux offers a solution of storing all your application state in one place, called a "store".Components then "dispatch" state changes to the store, not directly to other components.
 * he only way to mutate the state is to emit an action, an object describing what happened.
