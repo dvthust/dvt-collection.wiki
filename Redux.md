@@ -27,7 +27,8 @@
 * Redux Thunk middleware allows you to write action creators that return a function instead of an action.
 * A thunk is a function that wraps an expression to delay its evaluation.
 
-
+##### Other
+* [At todos example, What does the second parameter "ownProps" in container component FilterLink for?](https://github.com/reactjs/redux/issues/1507)
 
 
 
