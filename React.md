@@ -22,6 +22,7 @@
 * [React Router Documentation](http://knowbody.github.io/react-router-docs/)
 * [CSS-Trick : Leveling Up With React: React Router](https://css-tricks.com/learning-react-router/)
 * [React Router Tutorial](https://github.com/reactjs/react-router-tutorial)
+* [Universal JavaScript](https://medium.com/@mjackson/universal-javascript-4761051b7ae9)
 
 ##### Presentational and Container Component
 * [Presentational and Container Components](https://css-tricks.com/learning-react-container-components/)
