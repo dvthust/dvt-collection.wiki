@@ -15,3 +15,6 @@
 * [VueJs Cheat Sheet](https://dmytrish.net/lib/notes/vuejs.html)
 * [Vuejs Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 * [Vuetable-2 - data table simplify!](https://github.com/ratiw/vuetable-2)
+
+### Resource
+* [https://www.creative-tim.com/product/vue-paper-dashboard](https://cristijora.github.io/vue-paper-dashboard/#/admin/notifications)
