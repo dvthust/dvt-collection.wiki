@@ -26,4 +26,4 @@
 * [Nativebase Documentation](http://nativebase.io/docs/v0.5.13/guide/what-is-nativebase)
 
 ### Starter Kit
-[A Starter Kit for React Native + NativeBase + React Navigation + Redux + CodePush Apps (iOS & Android)](https://github.com/start-react/native-starter-kit)
+* [A Starter Kit for React Native + NativeBase + React Navigation + Redux + CodePush Apps (iOS & Android)](https://github.com/start-react/native-starter-kit)
