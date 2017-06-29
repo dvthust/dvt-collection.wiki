@@ -27,3 +27,4 @@
 
 ### Starter Kit
 * [A Starter Kit for React Native + NativeBase + React Navigation + Redux + CodePush Apps (iOS & Android)](https://github.com/start-react/native-starter-kit)
+* [React Native UI Kitten](https://akveo.github.io/react-native-ui-kitten/#/docs/quick-start/getting-started)
