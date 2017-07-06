@@ -2,6 +2,7 @@
 * malihu-custom-scrollbar-plugin https://github.com/malihu/malihu-custom-scrollbar-plugin
 * jQuery-slimScroll https://github.com/rochal/jQuery-slimScroll
 * jQuery Responsive Carousel. https://github.com/OwlCarousel2/OwlCarousel2
+* [JavaScript library for one-directional scrolling with item based navigation support. http://darsa.in/sly](https://github.com/darsain/sly)
 * Bootstrap Toggle is a highly flexible Bootstrap plugin that converts checkboxes into toggles http://www.bootstraptoggle.com
 * PNotify https://github.com/sciactive/pnotify
 * ICheck https://github.com/fronteed/iCheck/
