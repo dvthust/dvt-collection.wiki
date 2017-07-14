@@ -19,3 +19,6 @@ Laravel
 [Laravel package to enable sending push notifications to devices](https://github.com/davibennun/laravel-push-notification)
 * [Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.](https://github.com/Xethron/migrations-generator)
 
+### Laravel Passport
+* [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
+* [oauth2.thephpleague.com](https://oauth2.thephpleague.com/authorization-server/which-grant/)
