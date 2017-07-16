@@ -23,6 +23,8 @@ Laravel
 * [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
 * [oauth2.thephpleague.com](https://oauth2.thephpleague.com/authorization-server/which-grant/)
 * [Laravel 5 - How to create API Authentication using Passport ?](http://itsolutionstuff.com/post/laravel-5-how-to-create-api-authentication-using-passport-example.html)
+* [Laravel Passport](https://viblo.asia/p/laravel-passport-JQVGVZKyGyd)
+* [API Authentication (Passport)](http://giaphiep.com/docs/5.3/passport)
 
 ### JWT
 * [APIs and Laravel: Part 1 — JWT Primer](https://medium.com/@3lpsy/apis-and-laravel-part-1-jwt-74d5355fc7f8)
