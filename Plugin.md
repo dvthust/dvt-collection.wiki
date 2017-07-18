@@ -11,6 +11,7 @@
 * [Rating plugin for jQuery.](https://github.com/gjunge/rateit.js)
 * [jQuery Responsive Carousel](https://github.com/OwlCarousel2/OwlCarousel2)
 * [Easy to use, Element Printing Plugin for jQuery http://doersguild.github.io/jQuery.print](https://github.com/DoersGuild/jQuery.print)
+* [Video.js - open source HTML5 & Flash video player http://www.videojs.com](https://github.com/videojs/video.js)
 
 ### Modal
 * [An accessible dialog window library for all humans. https://github.com/matthieua/WOW http://humaan.com/modaal/](https://github.com/humaan/Modaal)
