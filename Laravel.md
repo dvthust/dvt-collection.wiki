@@ -12,7 +12,7 @@ Laravel
 * [Laravel 5 notification alert using bootstrap notify plugin example](http://itsolutionstuff.com/post/laravel-5-notification-alert-using-bootstrap-notify-plugin-exampleexample.html)
 * [An Introduction to Laravel Authorization Gates](https://laravel-news.com/authorization-gates?utm_medium=feed&utm_source=facebook.com&utm_campaign=Feed%3A+laravelnews)
 
-### Library
+### Library - Package
 * [An easy to use Fractal wrapper built for Laravel applications](https://github.com/spatie/laravel-fractal)
 * [Laravel package to generate a UUID according to the RFC 4122 standard. Only support for version 1, 3, 4 and 5 UUID are built-in.](https://github.com/webpatser/laravel-uuid)
 * [PHP Image Manipulation](https://github.com/Intervention/image)
@@ -25,6 +25,23 @@ Laravel
 * [Laravel 5 - How to create API Authentication using Passport ?](http://itsolutionstuff.com/post/laravel-5-how-to-create-api-authentication-using-passport-example.html)
 * [Laravel Passport](https://viblo.asia/p/laravel-passport-JQVGVZKyGyd)
 * [API Authentication (Passport)](http://giaphiep.com/docs/5.3/passport)
+
+##### Nearly unanimous support
+* [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
+* [Laravel IDE Helper](https://github.com/barryvdh/laravel-ide-helper)
+* [LaravelCollective HTML](https://github.com/LaravelCollective/html)
+##### Well-loved packages
+* [Fractal](https://github.com/thephpleague/fractal) or [ Laravel-Fractal](https://github.com/spatie/laravel-fractal)(for making APIs)
+* [Intervention Image (for modifying and creating images)](https://github.com/Intervention/image)
+* [Laravel Dusk (for browser-based testing)](https://github.com/laravel/dusk)
+* [Doctrine DBAL (for better database modifications)](https://github.com/doctrine/dbal)
+* [Laravel 5 Repositories](https://github.com/andersao/l5-repository)
+* [Laracast Flash - Easy flash notifications](https://github.com/laracasts/flash)
+* [Laravel Permission](https://github.com/spatie/Laravel-permission)
+* [A DOMPDF Wrapper for Laravel](https://github.com/barryvdh/laravel-dompdf)
+* [Laravel Excel](https://github.com/Maatwebsite/Laravel-Excel)
+* [Laravel Health Panel](https://github.com/antonioribeiro/health)
+
 
 ### JWT
 * [APIs and Laravel: Part 1 — JWT Primer](https://medium.com/@3lpsy/apis-and-laravel-part-1-jwt-74d5355fc7f8)
