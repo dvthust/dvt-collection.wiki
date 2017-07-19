@@ -18,6 +18,7 @@ Laravel
 * [PHP Image Manipulation](https://github.com/Intervention/image)
 [Laravel package to enable sending push notifications to devices](https://github.com/davibennun/laravel-push-notification)
 * [Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.](https://github.com/Xethron/migrations-generator)
+* [Provides a log viewer for Laravel 5](https://github.com/ARCANEDEV/LogViewer)
 
 ### Laravel Passport
 * [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
