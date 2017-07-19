@@ -2,6 +2,9 @@
 ##### Yarn Cheat Sheet
 * [Yarn Cheat Sheet](https://github.com/areai51/yarn-cheatsheet)
 
+##### Composer Cheat Sheet for developers
+* [Composer Cheat Sheet for developers](http://composer.json.jolicode.com/)
+
 ##### ASCII Figlet Generator
 * [ASCII Figlet Generator](http://www.askapache.com/online-tools/figlet-ascii/)
 
