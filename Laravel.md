@@ -20,6 +20,7 @@ Laravel
 * [Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.](https://github.com/Xethron/migrations-generator)
 * [Provides a log viewer for Laravel 5](https://github.com/ARCANEDEV/LogViewer)
 
+
 ### Laravel Passport
 * [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
 * [oauth2.thephpleague.com](https://oauth2.thephpleague.com/authorization-server/which-grant/)
@@ -39,6 +40,7 @@ Laravel
 * [Laravel 5 Repositories](https://github.com/andersao/l5-repository)
 * [Laracast Flash - Easy flash notifications](https://github.com/laracasts/flash)
 * [Laravel Permission](https://github.com/spatie/Laravel-permission)
+* [Bouncer handles roles and abilities for Eloquent models](https://github.com/JosephSilber/bouncer)
 * [A DOMPDF Wrapper for Laravel](https://github.com/barryvdh/laravel-dompdf)
 * [Laravel Excel](https://github.com/Maatwebsite/Laravel-Excel)
 * [Laravel Health Panel](https://github.com/antonioribeiro/health)
