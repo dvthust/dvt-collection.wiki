@@ -36,6 +36,7 @@
 * [Let’s build a “Github Repository Finder App” using React Native & NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native)
 
 ### App - Demo
+* [10 Open-sources React Native apps that you can’t ignore](https://reactsharing.com/10-open-sources-react-native-apps-trends-cant-ignore.html)
 * [News React Native - a product use react-native ](https://github.com/reactazteam/news)
 
 ### Library - Package
@@ -47,6 +48,6 @@
 * [A React Native button component customizable via props](https://github.com/APSL/react-native-button)
 * [Swiper component for React Native with previews, snapping effect and RTL support. Compatible with Android & iOS.](https://github.com/archriss/react-native-snap-carousel)
 * [The most complete chat UI for React Native http://gifted.chat](https://github.com/FaridSafi/react-native-gifted-chat)
-* [10 Open-sources React Native apps that you can’t ignore](https://reactsharing.com/10-open-sources-react-native-apps-trends-cant-ignore.html)
+
 
 
