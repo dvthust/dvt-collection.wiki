@@ -35,6 +35,9 @@
 * [Searching Data in React Native](https://briandouglas.me/posts/2016/02/08/searching-data-in-react-native)
 * [Let’s build a “Github Repository Finder App” using React Native & NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native)
 
+### App - Demo
+* [News React Native - a product use react-native ](https://github.com/reactazteam/news)
+
 ### Library - Package
 * [Native Directory is a curated list of 256 React Native libraries to help you build your projects.](http://native.directory/recommended)
 * [Lottie wrapper for React Native.](https://github.com/airbnb/lottie-react-native)
