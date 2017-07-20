@@ -34,3 +34,5 @@
 * [Searching Data in React Native](https://briandouglas.me/posts/2016/02/08/searching-data-in-react-native)
 * [Let’s build a “Github Repository Finder App” using React Native & NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native)
 
+### Library - Package
+* [Lottie wrapper for React Native.](https://github.com/airbnb/lottie-react-native)
