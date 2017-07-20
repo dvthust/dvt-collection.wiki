@@ -23,6 +23,7 @@
 * [Getting Started with React Native and Redux](https://www.youtube.com/watch?v=3msLwu25SQY&list=PLk083BmAphjtGWyZUuo1BiCS_ZAgps6j5)
 * [Awesome React Native - Tutorial ](http://www.awesome-react-native.com/#tutorials)
 
+
 ### Nativebase
 * [Nativebase Documentation](http://nativebase.io/docs/v0.5.13/guide/what-is-nativebase)
 
@@ -35,4 +36,14 @@
 * [Let’s build a “Github Repository Finder App” using React Native & NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native)
 
 ### Library - Package
+* [Native Directory is a curated list of 256 React Native libraries to help you build your projects.](http://native.directory/recommended)
 * [Lottie wrapper for React Native.](https://github.com/airbnb/lottie-react-native)
+* [A cross-platform Tab View component for React Native](https://github.com/react-native-community/react-native-tab-view)
+* [React Navigation - Learn once, navigate anywhere https://reactnavigation.org](https://github.com/react-community/react-navigation)
+* [React Native Vector Icons - Perfect for buttons, logos and nav/tab bars. Easy to extend, style and integrate into your project.](https://github.com/oblador/react-native-vector-icons)
+* [A React Native button component customizable via props](https://github.com/APSL/react-native-button)
+* [Swiper component for React Native with previews, snapping effect and RTL support. Compatible with Android & iOS.](https://github.com/archriss/react-native-snap-carousel)
+* [The most complete chat UI for React Native http://gifted.chat](https://github.com/FaridSafi/react-native-gifted-chat)
+
+
+
