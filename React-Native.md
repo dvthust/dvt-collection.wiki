@@ -53,5 +53,7 @@
 * [Swiper component for React Native with previews, snapping effect and RTL support. Compatible with Android & iOS.](https://github.com/archriss/react-native-snap-carousel)
 * [The most complete chat UI for React Native http://gifted.chat](https://github.com/FaridSafi/react-native-gifted-chat)
 
-
-
+### React Native Debugger
+* [The standalone app based on official debugger of React Native, and includes React Inspector / Redux DevTools](https://github.com/jhen0409/react-native-debugger)
+* [React Native Debugger + Expo = AWESOME](https://www.gravitywell.co.uk/latest/rd/posts/react-native-debugger-expo-awesome/)
+* [Create React Native App + React Native Debugger](https://www.youtube.com/watch?v=JY279kbJ0KM)
