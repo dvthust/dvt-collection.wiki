@@ -59,3 +59,5 @@ Laravel
 * [Laravel Roles Permissions Admin - Spatie version](https://github.com/LaravelDaily/laravel-roles-permissions-manager)
 * [Laravel Roles Permissions Admin - Bouncer version](https://github.com/LaravelDaily/laravel-roles-permissions-bouncer)
 
+### Laravel 5.5
+* [What Are the New Features in Laravel 5.5?](https://www.sitepoint.com/new-features-laravel-5-5/)
