@@ -19,6 +19,7 @@
 
 ## CSS
 * [Animate.css](https://github.com/daneden/animate.css)
+* [A collection of HTML element and attribute style-normalizations http://necolas.github.io/normalize.css/](https://github.com/necolas/normalize.css) - Bootstrap use this plugin.
 
 ## PHP
 * Laravel Shopping Cart : https://github.com/Crinsane/LaravelShoppingcart
