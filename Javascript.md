@@ -12,3 +12,6 @@
 
 ###
 * [A powerful, interactive charting and visualization library for browser http://echarts.baidu.com/](https://github.com/ecomfe/echarts)
+
+###
+* [https://github.com/denysdovhan/wtfjs](A list of funny and tricky JavaScript examples)
