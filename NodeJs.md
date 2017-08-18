@@ -19,7 +19,7 @@
 * [debug](https://www.npmjs.com/package/debug) : A tiny node debugging utility modelled after node core's debugging technique.
 * [morgan ](https://www.npmjs.com/package/morgan) : An HTTP request logger middleware for node.
 * [serve-favicon](https://www.npmjs.com/package/serve-favicon) : Node.js middleware for serving a favicon.
-
+* [mongoose](elegant mongodb object modeling for node.js)
 
 
 
