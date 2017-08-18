@@ -10,3 +10,8 @@
 
 ### Lib
 * [A simple cron-like job scheduler for Node.js http://merencia.com/node-cron/](https://github.com/merencia/node-cron)
+
+### My Express Starter Kit
+##### Dependencies 
+* nodemon : [Monitor for any changes in your node.js application and automatically restart the server - perfect for development http://nodemon.io/](https://github.com/remy/nodemon/)
+
