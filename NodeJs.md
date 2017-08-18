@@ -12,6 +12,18 @@
 * [A simple cron-like job scheduler for Node.js http://merencia.com/node-cron/](https://github.com/merencia/node-cron)
 
 ### My Express Starter Kit
-##### Dependencies 
+### Node Dependencies 
 * nodemon : [Monitor for any changes in your node.js application and automatically restart the server - perfect for development http://nodemon.io/](https://github.com/remy/nodemon/)
+* [body-parser](https://www.npmjs.com/package/body-parser) : This parses the body portion of an incoming HTTP request and makes it easier to extract different parts of the contained information. For example, you can use this to read POST parameters.
+* [cookie-parser ](https://www.npmjs.com/package/cookie-parser) : Used to parse the cookie header and populate req.cookies (essentially provides a convenient method for accessing cookie information).
+* [debug](https://www.npmjs.com/package/debug) : A tiny node debugging utility modelled after node core's debugging technique.
+* [morgan ](https://www.npmjs.com/package/morgan) : An HTTP request logger middleware for node.
+* [serve-favicon](https://www.npmjs.com/package/serve-favicon) : Node.js middleware for serving a favicon.
+
+
+
+
+
+
+
 
