@@ -16,6 +16,8 @@
 * [Redux, React Navigation, and React Native](https://developerlife.com/2017/05/25/redux-react-navigation-and-react-native/)
 
 #### Resource
+* [React Sharing ](reactsharing.com)
+* [Rational App Dev](http://rationalappdev.com/)
 * [Customizable set of components for React Native applications](https://github.com/shoutem/ui)
 * [React Native Elements UI Toolkit](https://github.com/react-native-community/react-native-elements)
 * [Essential cross-platform UI components for React Native ](https://github.com/GeekyAnts/NativeBase)
