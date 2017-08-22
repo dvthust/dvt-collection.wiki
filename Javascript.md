@@ -9,6 +9,8 @@
 
 ##### Concept
 * Pure function : They must be pure functions—functions that return the exact same output for given inputs
+* [Function hoisting ](https://gist.github.com/maxogden/4bed247d9852de93c94c) 
+* [Callback Hell](http://callbackhell.com/)
 
 ###
 * [A powerful, interactive charting and visualization library for browser http://echarts.baidu.com/](https://github.com/ecomfe/echarts)
