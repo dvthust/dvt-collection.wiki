@@ -38,6 +38,7 @@
 * [Let’s build a “Github Repository Finder App” using React Native & NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native)
 * [http://rationalappdev.com/movie-tickets-booking-app-with-react-native/](https://github.com/rationalappdev/MovieTickets)
 * [React Native beginner should be known 3 tutorials of listview component](https://reactsharing.com/react-native-beginner-known-3-tutorials-listview-components.html)
+* [FlatList Component - React Native](https://medium.com/react-native-development/how-to-use-the-flatlist-component-react-native-basics-92c482816fe6)
 
 ### App - Demo
 * [10 Open-sources React Native apps that you can’t ignore](https://reactsharing.com/10-open-sources-react-native-apps-trends-cant-ignore.html)
