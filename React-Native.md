@@ -1,3 +1,6 @@
+### Project Structure
+* [Organizing a React Native Project](https://medium.com/the-react-native-log/organizing-a-react-native-project-9514dfadaa0)
+
 * [Awesome React Native](https://github.com/jondot/awesome-react-native)
 [Example App](https://rnplay.org/apps/picks)
 * [https://github.com/ReactNativeNews/React-Native-Apps](https://github.com/ReactNativeNews/React-Native-Apps)
