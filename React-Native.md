@@ -1,5 +1,6 @@
 ### Project Structure
 * [Organizing a React Native Project](https://medium.com/the-react-native-log/organizing-a-react-native-project-9514dfadaa0) - [Source](https://github.com/spencercarli/react-native-meteor-boilerplate)
+* [React native project structure, maximum code reuse](http://www.appa2z.com/2017/03/react-native-project-structure-maximum.html)
 
 * [Awesome React Native](https://github.com/jondot/awesome-react-native)
 [Example App](https://rnplay.org/apps/picks)
