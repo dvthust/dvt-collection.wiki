@@ -37,6 +37,7 @@ Laravel
 * [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
 * [Laravel IDE Helper](https://github.com/barryvdh/laravel-ide-helper)
 * [LaravelCollective HTML](https://github.com/LaravelCollective/html)
+
 ##### Well-loved packages
 * [Fractal](https://github.com/thephpleague/fractal) or [ Laravel-Fractal](https://github.com/spatie/laravel-fractal)(for making APIs)
 * [Intervention Image (for modifying and creating images)](https://github.com/Intervention/image)
@@ -65,3 +66,4 @@ Laravel
 
 ### Laravel 5.5
 * [What Are the New Features in Laravel 5.5?](https://www.sitepoint.com/new-features-laravel-5-5/)
+* [Laravel Bash Aliases](https://laravel-news.com/bash-aliases?utm_medium=feed&utm_source=facebook.com&utm_campaign=Feed%3A+laravelnews)
