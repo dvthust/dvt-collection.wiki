@@ -18,3 +18,4 @@
 
 ### Resource
 * [https://www.creative-tim.com/product/vue-paper-dashboard](https://cristijora.github.io/vue-paper-dashboard/#/admin/notifications)
+* [Announcing Vuedo - Blog: An open source project built with Laravel and Vue.js.](https://m.dotdev.co/announcing-vuedo-an-open-source-project-built-with-laravel-and-vue-js-84f371409401) 
