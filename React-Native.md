@@ -48,7 +48,7 @@
 * [10 Open-sources React Native apps that you can’t ignore](https://reactsharing.com/10-open-sources-react-native-apps-trends-cant-ignore.html)
 * [News React Native - a product use react-native ](https://github.com/reactazteam/news)
 * [Dribbble app built with React Native](https://github.com/catalinmiron/react-native-dribbble-app)
-
+* [Nike+ Running - React Native  UI & UX Prototype of redesigned Nike+ Running App.](https://github.com/virusvn/react-native-nike-running)
 
 ### Library - Package
 * [Native Directory is a curated list of 256 React Native libraries to help you build your projects.](http://native.directory/recommended)
