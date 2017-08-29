@@ -12,6 +12,8 @@
 * [Function hoisting ](https://gist.github.com/maxogden/4bed247d9852de93c94c) 
 * [Callback Hell](http://callbackhell.com/)
 * [Debouncing and Throttling Explained Through Examples](https://css-tricks.com/debouncing-throttling-explained-examples/)
+* [ The difference between Debounce and Throttle](http://alexbaden.me/debounce-throttle/)
+
 ###
 * [A powerful, interactive charting and visualization library for browser http://echarts.baidu.com/](https://github.com/ecomfe/echarts)
 
