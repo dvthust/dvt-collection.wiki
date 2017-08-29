@@ -11,7 +11,7 @@
 * [Vue.js 2.2 Complete API Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 
 ### Tutorial
-* [Vue JS 2 Tutorial Video](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa)
+* [Vue JS 2 Tutorial Video](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa) - [Soure](https://github.com/iamshaunjp/vuejs-playlist)
 * [Social network in laravel 5.3 and vuejs 2.0](https://www.youtube.com/playlist?list=PLZAiN3wmUtzV1eI7mAxERQaE2LkyA5Nh6)
 * https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O
 * https://hackernoon.com/5-free-vuejs-tutorials-3caa8ff865e9#.psd7gwde8
