@@ -1,3 +1,7 @@
+### Awesome Vue
+[Awesome Vue](https://github.com/vuejs/awesome-vue)
+
+
 ### Plugins
 * [Material Component Framework for Vue.js 2 https://vuetifyjs.com](https://github.com/vuetifyjs/vuetify)
 
