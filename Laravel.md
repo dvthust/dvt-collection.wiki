@@ -24,7 +24,7 @@ Laravel
 [Laravel package to enable sending push notifications to devices](https://github.com/davibennun/laravel-push-notification)
 * [Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.](https://github.com/Xethron/migrations-generator)
 * [Provides a log viewer for Laravel 5](https://github.com/ARCANEDEV/LogViewer)
-
+* [Trickster is an Laravel plugin that I am working on. Trickster provides tricks that makes the coding easy.](https://github.com/secrethash/trickster)
 
 ### Laravel Passport
 * [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
