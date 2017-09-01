@@ -28,6 +28,6 @@
 * [Announcing Vuedo - Blog: An open source project built with Laravel and Vue.js.](https://m.dotdev.co/announcing-vuedo-an-open-source-project-built-with-laravel-and-vue-js-84f371409401) 
 
 ### VueJs Style Guide
-* [Vuejs Style Guide](https://vue-style-guide-dev.surge.sh/)
-
+* [Vuejs Style Guide](https://vue-style-guide-dev.surge.sh/v2/guide/style-guide.html)
+* [Vue.js Component Style Guide](https://pablohpsilva.github.io/vuejs-component-style-guide/#/)
 
