@@ -19,3 +19,6 @@
 
 ###
 * [https://github.com/denysdovhan/wtfjs](A list of funny and tricky JavaScript examples)
+
+### Style Guide
+* [Airbnb Javascript Style Guide](http://airbnb.io/javascript/)
