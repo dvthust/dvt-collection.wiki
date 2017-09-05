@@ -1,5 +1,8 @@
 Laravel 
 
+### Useful
+* [Convert MySQL Workbench SQL script to laravel migration](http://www.adolfocuadros.com/sql_to_laravel/)
+
 ### Article
 * [Laravel Best Practices (previously Laravel The Right Way) http://www.laravelbestpractices.com/](https://github.com/laraveltherightway/laraveltherightway.github.io)
 * [Learn how to reset your password from API in Laravel 5](http://blog.nasrulhazim.com/2017/01/reset-your-password-from-api/?utm_source=learninglaravel.net)
