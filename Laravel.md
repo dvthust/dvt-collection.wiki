@@ -15,7 +15,7 @@ Laravel
 ##### How To Create Helper Functions in Laravel
 * [How To Create Helper Functions in Laravel](https://medium.com/teknomuslim/how-to-create-helper-functions-in-laravel-d769d12218d4)
 * [How to Create a Laravel Helper](https://code.tutsplus.com/tutorials/how-to-create-a-laravel-helper--cms-28537)
-* [https://stackoverflow.com/questions/28290332/best-practices-for-custom-helpers-on-laravel-5/28360186#28360186](Best practices for custom helpers on Laravel 5)
+* [Best practices for custom helpers on Laravel 5](https://stackoverflow.com/questions/28290332/best-practices-for-custom-helpers-on-laravel-5/28360186#28360186)
 
 ### Library - Package
 * [An easy to use Fractal wrapper built for Laravel applications](https://github.com/spatie/laravel-fractal)
