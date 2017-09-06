@@ -13,6 +13,7 @@ Laravel
 * [Add Laravel to Path on Mac OSX](https://threenine.co.uk/add-laravel-to-path-on-mac-osx/)
 
 ### Tut
+* [Custom User Authentication in Laravel](https://phpbits.in/custom-user-authentication-laravel/)
 * [Laravel 5 notification alert using bootstrap notify plugin example](http://itsolutionstuff.com/post/laravel-5-notification-alert-using-bootstrap-notify-plugin-exampleexample.html)
 * [An Introduction to Laravel Authorization Gates](https://laravel-news.com/authorization-gates?utm_medium=feed&utm_source=facebook.com&utm_campaign=Feed%3A+laravelnews)
 ##### How To Create Helper Functions in Laravel
