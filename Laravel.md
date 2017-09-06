@@ -29,6 +29,7 @@ Laravel
 * [Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.](https://github.com/Xethron/migrations-generator)
 * [Provides a log viewer for Laravel 5](https://github.com/ARCANEDEV/LogViewer)
 * [Trickster is an Laravel plugin that I am working on. Trickster provides tricks that makes the coding easy.](https://github.com/secrethash/trickster)
+* [Laravel Breadcrumbs - A simple Laravel-style way to create breadcrumbs](https://github.com/davejamesmiller/laravel-breadcrumbs)
 
 ### Laravel Passport
 * [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
