@@ -2,6 +2,7 @@ Laravel
 
 ### Useful
 * [Convert MySQL Workbench SQL script to laravel migration](http://www.adolfocuadros.com/sql_to_laravel/)
+* [Laravel Query Builder - Advanced SQL Query](http://laravel-docs.pl/queries)
 
 ### Article
 * [Laravel Best Practices (previously Laravel The Right Way) http://www.laravelbestpractices.com/](https://github.com/laraveltherightway/laraveltherightway.github.io)
