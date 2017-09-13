@@ -15,6 +15,12 @@
 * [HubSpot/Tether  - A positioning engine to make overlays, tooltips and dropdowns better #hubspot-open-source](https://github.com/HubSpot/tether/)
 * [A JavaScript library that provides a convenient way to create CSS transitions pragmatically http://transitionjs.org](http://vndic.naver.com/)
 * [Automatic page load progress bar](http://github.hubspot.com/pace/docs/welcome/)
+* [fullPage plugin by Alvaro Trigo. Create full screen pages fast and simple http://alvarotrigo.com/fullPage/](https://github.com/alvarotrigo/fullPage.js)
+* [A JavaScript Typing Animation Library http://www.mattboldt.com/demos/typed-js/](https://github.com/mattboldt/typed.js/)
+* [Trigger a function when you scroll to an element](http://imakewebthings.com/waypoints/)
+* [Javascript syntax highlighter https://highlightjs.org/](https://github.com/isagalaev/highlight.js)
+* [Make use of your favicon with badges, images or videos http://lab.ejci.net/favico.js/](https://github.com/ejci/favico.js)
+[ Elegant, responsive, flexible and lightweight notification plugin with no dependencies.](https://github.com/dolce/iziToast)
 
 ### Modal
 * [An accessible dialog window library for all humans. https://github.com/matthieua/WOW http://humaan.com/modaal/](https://github.com/humaan/Modaal)
