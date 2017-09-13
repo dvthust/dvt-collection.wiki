@@ -33,6 +33,7 @@ Laravel
 * [Provides a log viewer for Laravel 5](https://github.com/ARCANEDEV/LogViewer)
 * [Trickster is an Laravel plugin that I am working on. Trickster provides tricks that makes the coding easy.](https://github.com/secrethash/trickster)
 * [Laravel Breadcrumbs - A simple Laravel-style way to create breadcrumbs](https://github.com/davejamesmiller/laravel-breadcrumbs)
+* [Transform PHP data to JavaScript](https://github.com/laracasts/PHP-Vars-To-Js-Transformer)
 
 ### Laravel Passport
 * [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
