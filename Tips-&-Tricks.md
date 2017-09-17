@@ -12,3 +12,4 @@
 #### [Wine: Run window application for mac](https://www.davidbaumgold.com/tutorials/wine-mac/)g 2 button submit tới 2 url khác nhau, sử dụng thuộc tính formaction trên các button. Ví dụ: CollectionPlan (Tyoshukin).
 
 * [ a list of everything that could go into <head> tag](https://github.com/joshbuchea/HEAD)
+* [What is the difference between uuid ,udid and device token in ios stack overflow](https://stackoverflow.com/questions/34312394/what-is-the-difference-between-uuid-udid-and-device-token-in-ios-stack-overflow?noredirect=1&lq=1)
