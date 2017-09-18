@@ -72,6 +72,7 @@ Laravel
 * [Laravel based Framework for creating modern, powerful administration interfaces with very little effort.](http://docs.adminarchitect.com/index)
 * [Laravel Api Startup ](https://github.com/yedincisenol/laravel-api-startup)
 * [A Boilerplate Project For Laravel API's](https://github.com/devingray/laravel-api-boilerplate)
+* [Laravel 5 Beauty - Simple Blog Application](https://github.com/ChuckHeintzelman/l5beauty)
 
 ### CMS
 * [Giới thiệu top 5 Laravel-based CMSs được đánh giá cao](https://viblo.asia/p/gioi-thieu-top-5-laravel-based-cmss-duoc-danh-gia-cao-YWOZrekvKQ0)
