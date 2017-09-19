@@ -19,11 +19,12 @@ Laravel
 * [An Introduction to Laravel Authorization Gates](https://laravel-news.com/authorization-gates?utm_medium=feed&utm_source=facebook.com&utm_campaign=Feed%3A+laravelnews)
 * [How to Use Queue in Laravel 5.4 For Email Verification](https://hackernoon.com/how-to-use-queue-in-laravel-5-4-for-email-verification-3617527a7dbf)
 
+
 ##### How To Create Helper Functions in Laravel
 * [How To Create Helper Functions in Laravel](https://medium.com/teknomuslim/how-to-create-helper-functions-in-laravel-d769d12218d4)
 * [How to Create a Laravel Helper](https://code.tutsplus.com/tutorials/how-to-create-a-laravel-helper--cms-28537)
 * [Best practices for custom helpers on Laravel 5](https://stackoverflow.com/questions/28290332/best-practices-for-custom-helpers-on-laravel-5/28360186#28360186)
-
+* [The Ultimate Like System For Laravel Thanks To Many to Many Polymorphic Relationships](https://mydnic.be/post/the-perfect-like-system-for-laravel)
 ### Library - Package
 * [An easy to use Fractal wrapper built for Laravel applications](https://github.com/spatie/laravel-fractal)
 * [Laravel package to generate a UUID according to the RFC 4122 standard. Only support for version 1, 3, 4 and 5 UUID are built-in.](https://github.com/webpatser/laravel-uuid)
