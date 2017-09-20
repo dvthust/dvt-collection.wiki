@@ -18,7 +18,7 @@ Laravel
 * [Laravel 5 notification alert using bootstrap notify plugin example](http://itsolutionstuff.com/post/laravel-5-notification-alert-using-bootstrap-notify-plugin-exampleexample.html)
 * [An Introduction to Laravel Authorization Gates](https://laravel-news.com/authorization-gates?utm_medium=feed&utm_source=facebook.com&utm_campaign=Feed%3A+laravelnews)
 * [How to Use Queue in Laravel 5.4 For Email Verification](https://hackernoon.com/how-to-use-queue-in-laravel-5-4-for-email-verification-3617527a7dbf)
-
+* [Active menu state using route attributes](http://www.krucas.com/2015/07/active-menu-state-using-route-attributes/)
 
 ##### How To Create Helper Functions in Laravel
 * [How To Create Helper Functions in Laravel](https://medium.com/teknomuslim/how-to-create-helper-functions-in-laravel-d769d12218d4)
