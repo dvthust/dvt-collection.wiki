@@ -21,6 +21,7 @@
 * [Javascript syntax highlighter https://highlightjs.org/](https://github.com/isagalaev/highlight.js)
 * [Make use of your favicon with badges, images or videos http://lab.ejci.net/favico.js/](https://github.com/ejci/favico.js)
 [ Elegant, responsive, flexible and lightweight notification plugin with no dependencies.](https://github.com/dolce/iziToast)
+* [LazyLoad is a fast, lightweight and flexible script to allow you enhance performance](https://github.com/verlok/lazyload)
 
 ### Modal
 * [An accessible dialog window library for all humans. https://github.com/matthieua/WOW http://humaan.com/modaal/](https://github.com/humaan/Modaal)
