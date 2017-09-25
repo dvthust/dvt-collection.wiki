@@ -74,8 +74,10 @@ Laravel
 * [Laravel Roles Permissions Admin - Bouncer version](https://github.com/LaravelDaily/laravel-roles-permissions-bouncer)
 * [Laravel based Framework for creating modern, powerful administration interfaces with very little effort.](http://docs.adminarchitect.com/index)
 * [Laravel Api Startup ](https://github.com/yedincisenol/laravel-api-startup)
+* [An API Boilerplate to create a ready-to-use REST API in seconds.](https://github.com/francescomalatesta/laravel-api-boilerplate-jwt)
 * [A Boilerplate Project For Laravel API's](https://github.com/devingray/laravel-api-boilerplate)
 * [Laravel 5 Beauty - Simple Blog Application](https://github.com/ChuckHeintzelman/l5beauty) - [Tutorial](http://laravelcoding.com/blog?tag=L5+Beauty)
+
 
 ### CMS
 * [Giới thiệu top 5 Laravel-based CMSs được đánh giá cao](https://viblo.asia/p/gioi-thieu-top-5-laravel-based-cmss-duoc-danh-gia-cao-YWOZrekvKQ0)
