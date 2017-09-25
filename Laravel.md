@@ -25,6 +25,7 @@ Laravel
 * [How to Create a Laravel Helper](https://code.tutsplus.com/tutorials/how-to-create-a-laravel-helper--cms-28537)
 * [Best practices for custom helpers on Laravel 5](https://stackoverflow.com/questions/28290332/best-practices-for-custom-helpers-on-laravel-5/28360186#28360186)
 * [The Ultimate Like System For Laravel Thanks To Many to Many Polymorphic Relationships](https://mydnic.be/post/the-perfect-like-system-for-laravel)
+
 ### Library - Package
 * [An easy to use Fractal wrapper built for Laravel applications](https://github.com/spatie/laravel-fractal)
 * [Laravel package to generate a UUID according to the RFC 4122 standard. Only support for version 1, 3, 4 and 5 UUID are built-in.](https://github.com/webpatser/laravel-uuid)
@@ -35,6 +36,7 @@ Laravel
 * [Trickster is an Laravel plugin that I am working on. Trickster provides tricks that makes the coding easy.](https://github.com/secrethash/trickster)
 * [Laravel Breadcrumbs - A simple Laravel-style way to create breadcrumbs](https://github.com/davejamesmiller/laravel-breadcrumbs)
 * [Transform PHP data to JavaScript](https://github.com/laracasts/PHP-Vars-To-Js-Transformer)
+* [How to use eChart in Laravel 5.5 ](http://krissanawat.com/2017/09/24/use-echart-laravel-5-5/?fb_node=342987825830802)
 
 ### Laravel Passport
 * [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
