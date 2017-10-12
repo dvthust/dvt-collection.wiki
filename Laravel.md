@@ -21,10 +21,11 @@ Laravel
 * [How to Use Queue in Laravel 5.4 For Email Verification](https://hackernoon.com/how-to-use-queue-in-laravel-5-4-for-email-verification-3617527a7dbf)
 * [Active menu state using route attributes](http://www.krucas.com/2015/07/active-menu-state-using-route-attributes/)
 * [Hướng dẫn cài đặt và sử dụng Laravel Debugbar](https://allaravel.com/laravel-packages/huong-dan-cai-dat-va-su-dung-laravel-debugbar/)
+* 
 
 ##### How To Create Helper Functions in Laravel
 * [How To Create Helper Functions in Laravel](https://medium.com/teknomuslim/how-to-create-helper-functions-in-laravel-d769d12218d4)
-* [How to Create a Laravel Helper](https://code.tutsplus.com/tutorials/how-to-create-a-laravel-helper--cms-28537)
+* [How to Create a Larave[Laravel 5.5 - create custom 404 error page](http://hdtuto.com/article/laravel-55-create-custom-404-error-page)l Helper](https://code.tutsplus.com/tutorials/how-to-create-a-laravel-helper--cms-28537)
 * [Best practices for custom helpers on Laravel 5](https://stackoverflow.com/questions/28290332/best-practices-for-custom-helpers-on-laravel-5/28360186#28360186)
 * [The Ultimate Like System For Laravel Thanks To Many to Many Polymorphic Relationships](https://mydnic.be/post/the-perfect-like-system-for-laravel)
 
