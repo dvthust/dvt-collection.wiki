@@ -1,7 +1,6 @@
 
 * [Awesome Js - Javascript Interview Question](https://github.com/ggomaeng/awesome-js#a1.0.1)
 
-
 * **Lodash** : [Lodash makes JavaScript easier by taking the hassle out of working with arrays, numbers, objects, strings, etc.](https://github.com/lodash/lodash/)
 => [You don't (may not) need Lodash/Underscore](https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore) : Lists of Javascript methods which you can use natively + Eslint Plugin
 
@@ -22,3 +21,6 @@
 
 ### Style Guide
 * [Airbnb Javascript Style Guide](http://airbnb.io/javascript/)
+
+### Tutorial
+* [Ways to Remove Those Pesky console.log Statements](http://elijahmanor.com/grunt-away-those-pesky-console-log-statements/)
