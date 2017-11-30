@@ -5,6 +5,7 @@ Laravel
 * [Laravel Query Builder - Advanced SQL Query](http://laravel-docs.pl/queries)
 
 ### Article
+* [How To Build An Efficient and SEO Friendly Multilingual Architecture For Your Laravel Application](https://mydnic.be/post/how-to-build-an-efficient-and-seo-friendly-multilingual-architecture-for-your-laravel-application)
 * [Laravel Best Practices (previously Laravel The Right Way) http://www.laravelbestpractices.com/](https://github.com/laraveltherightway/laraveltherightway.github.io)
 * [Learn how to reset your password from API in Laravel 5](http://blog.nasrulhazim.com/2017/01/reset-your-password-from-api/?utm_source=learninglaravel.net)
 * [The simple guide to deploy Laravel 5 application on shared hosting](https://medium.com/laravel-news/the-simple-guide-to-deploy-laravel-5-application-on-shared-hosting-1a8d0aee923e#.f596b93jq)
