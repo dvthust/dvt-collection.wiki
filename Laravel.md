@@ -47,6 +47,10 @@ Laravel
 * [How to use eChart in Laravel 5.5 ](http://krissanawat.com/2017/09/24/use-echart-laravel-5-5/?fb_node=342987825830802)
 * [Easy creation of slugs for your Eloquent models in Laravel](https://github.com/cviebrock/eloquent-sluggable)
 
+### Laravel Mix
+* [Laravel Mix Documentation](https://github.com/JeffreyWay/laravel-mix/tree/master/docs)
+* [Laravel Mix công cụ xây dựng tổng hợp cho dự án Laravel](https://allaravel.com/laravel-tutorials/laravel-mix-cong-cu-xay-dung-tong-hop-cho-du-an-laravel/)
+
 ### Laravel Passport
 * [OAuth2 Documentation](https://tools.ietf.org/html/rfc6749)
 * [oauth2.thephpleague.com](https://oauth2.thephpleague.com/authorization-server/which-grant/)
