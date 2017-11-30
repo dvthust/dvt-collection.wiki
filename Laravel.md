@@ -5,6 +5,7 @@ Laravel
 * [Laravel Query Builder - Advanced SQL Query](http://laravel-docs.pl/queries)
 
 ### Article
+* [Non-breaking, SEO Friendly Urls in Laravel](https://sebastiandedeyne.com/posts/2017/non-breaking-seo-friendly-urls-in-laravel)
 * [Using Hashids and Laravel Route Binding to Obfuscate Auto-Incrementing IDs](https://medium.com/sammich-shop/using-hashids-and-laravel-route-binding-to-obfuscate-auto-incrementing-ids-e6c0a328dfb5)
 * [How To Build An Efficient and SEO Friendly Multilingual Architecture For Your Laravel Application](https://mydnic.be/post/how-to-build-an-efficient-and-seo-friendly-multilingual-architecture-for-your-laravel-application)
 * [Laravel Best Practices (previously Laravel The Right Way) http://www.laravelbestpractices.com/](https://github.com/laraveltherightway/laraveltherightway.github.io)
