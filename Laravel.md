@@ -72,6 +72,8 @@ Laravel
 * [Laravel Excel](https://github.com/Maatwebsite/Laravel-Excel)
 * [Laravel Health Panel](https://github.com/antonioribeiro/health)
 
+### Model Binding
+[Cleaner Laravel Controllers with Route Model Binding](https://scotch.io/tutorials/cleaner-laravel-controllers-with-route-model-binding)
 
 ### JWT
 * [APIs and Laravel: Part 1 — JWT Primer](https://medium.com/@3lpsy/apis-and-laravel-part-1-jwt-74d5355fc7f8)
