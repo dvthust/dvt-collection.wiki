@@ -5,6 +5,7 @@ Laravel
 * [Laravel Query Builder - Advanced SQL Query](http://laravel-docs.pl/queries)
 
 ### Article
+* [Understanding polymorphic relationships In laravel](http://www.dunebook.com/understanding-polymorphic-relationships-in-laravel/)
 * [A user-friendly alternative to CAPTCHA](https://www.the-escape.co.uk/more/technical/a-user-friendly-alternative-to-captcha)
 * [Non-breaking, SEO Friendly Urls in Laravel](https://sebastiandedeyne.com/posts/2017/non-breaking-seo-friendly-urls-in-laravel)
 * [Using Hashids and Laravel Route Binding to Obfuscate Auto-Incrementing IDs](https://medium.com/sammich-shop/using-hashids-and-laravel-route-binding-to-obfuscate-auto-incrementing-ids-e6c0a328dfb5)
