@@ -78,6 +78,7 @@ Laravel
 * [A DOMPDF Wrapper for Laravel](https://github.com/barryvdh/laravel-dompdf)
 * [Laravel Excel](https://github.com/Maatwebsite/Laravel-Excel)
 * [Laravel Health Panel](https://github.com/antonioribeiro/health)
+* [SEOTools - SEO Tools for Laravel and Lumen](https://github.com/artesaos/seotools)
 
 ### Model Binding
 [Cleaner Laravel Controllers with Route Model Binding](https://scotch.io/tutorials/cleaner-laravel-controllers-with-route-model-binding)
