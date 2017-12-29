@@ -105,6 +105,7 @@ Laravel
 ### Laravel 5.5
 * [What Are the New Features in Laravel 5.5?](https://www.sitepoint.com/new-features-laravel-5-5/)
 * [Laravel Bash Aliases](https://laravel-news.com/bash-aliases?utm_medium=feed&utm_source=facebook.com&utm_campaign=Feed%3A+laravelnews)
+* [Database Transactions in Laravel](http://fideloper.com/laravel-database-transactions)
 
 ### Laravel Style Guide
 * [Laravel Blade Style Guide](https://github.com/tightenco/blade-style-guide)
