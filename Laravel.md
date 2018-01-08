@@ -27,6 +27,7 @@ Laravel
 * [Active menu state using route attributes](http://www.krucas.com/2015/07/active-menu-state-using-route-attributes/)
 * [Hướng dẫn cài đặt và sử dụng Laravel Debugbar](https://allaravel.com/laravel-packages/huong-dan-cai-dat-va-su-dung-laravel-debugbar/)
 * [Laravel 5.5 - create custom 404 error page](http://hdtuto.com/article/laravel-55-create-custom-404-error-page)
+* [Laravel Page View Counter](https://viblo.asia/p/laravel-page-view-counter-3Q75wg275Wb)
 
 ##### How To Create Helper Functions in Laravel
 * [How To Create Helper Functions in Laravel](https://medium.com/teknomuslim/how-to-create-helper-functions-in-laravel-d769d12218d4)
