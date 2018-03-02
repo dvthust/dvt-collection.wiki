@@ -14,5 +14,7 @@
 ### Helpful Plugin
 * [Debug Bar](https://wordpress.org/plugins/debug-bar/)
 
+### Wordpress Boilerplate
+* [Bedrock](https://roots.io/bedrock/)
 
 
