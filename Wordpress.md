@@ -6,3 +6,12 @@
 ### Coding Style
 * [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/)
 * [Tips for Best Practices in WordPress Development](https://code.tutsplus.com/articles/tips-for-best-practices-in-wordpress-development--cms-20649)
+
+### Theme Development
+* 
+
+### Helpful Plugin
+* [Debug Bar](https://wordpress.org/plugins/debug-bar/)
+
+
+
