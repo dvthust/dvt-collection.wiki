@@ -9,7 +9,7 @@
 * [Tips for Best Practices in WordPress Development](https://code.tutsplus.com/articles/tips-for-best-practices-in-wordpress-development--cms-20649)
 
 ### Theme Development
-* 
+* [Wordpress Codex Theme Development](https://codex.wordpress.org/Theme_Development)
 
 ### Helpful Plugin
 * [Debug Bar](https://wordpress.org/plugins/debug-bar/)
