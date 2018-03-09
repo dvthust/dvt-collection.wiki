@@ -10,6 +10,7 @@
 * [Tips for Best Practices in WordPress Development](https://code.tutsplus.com/articles/tips-for-best-practices-in-wordpress-development--cms-20649)
 
 ### Theme Development
+* [Plugin Handbook](https://developer.wordpress.org/plugins/intro/)
 * [Theme Handbook](https://developer.wordpress.org/themes/getting-started/)
 * [18 Best WordPress Theme Development Documentation And Resources](http://createwptheme.com/wordpress-theme-development-documentation/)
 * [Wordpress Codex Theme Development](https://codex.wordpress.org/Theme_Development)
