@@ -4,6 +4,7 @@
 * [Understanding and Working With Data in WordPress](https://code.tutsplus.com/tutorials/understanding-and-working-with-data-in-wordpress--cms-20567)
 * [Using Composer with WordPress](https://roots.io/using-composer-with-wordpress/)
 * [5 Ways to Debug WordPress](https://nacin.com/2010/04/23/5-ways-to-debug-wordpress/)
+* [VISUALIZE THE WORDPRESS TEMPLATE HIERARCHY](https://wphierarchy.com/)
 
 ### Coding Style
 * [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/)
