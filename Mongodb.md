@@ -1,3 +1,6 @@
+### Tutorial
+* [MongoDB – Allow remote access](https://www.mkyong.com/mongodb/mongodb-allow-remote-access/)
+
 ### Mongodb on AWS Server Note 👍 
 -- How do I access mongo shell? 
 + mongo -> error: Failed global initialization: BadValue Invalid or no user locale set. Please ensure LANG and/or LC_* environment variables are set correctly.
