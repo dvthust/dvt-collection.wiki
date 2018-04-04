@@ -2,6 +2,7 @@
 * [COMPLETE NEWBIE GUIDE TO BUILD CENTOS SERVER TO HOST WEBSITES](http://www.servermom.org/complete-newbie-guide-to-build-centos-server-to-host-websites/)
 * [20 TOP MOST USED & COMMON SSH COMMANDS](http://www.servermom.org/top-most-used-common-ssh-commands/56/)
 * [USING PUTTY TO SSH TO YOUR SERVER FROM WINDOWS](http://www.servermom.org/using-putty-to-ssh-to-your-server-from-windows/46/)
+* [Zipping and Unzipping Files under Linux](https://www.cyberciti.biz/tips/how-can-i-zipping-and-unzipping-files-under-linux.html)
 
 ### Command
 * uname -a : command will display your Linux system’s OS type. This is the universal command and it will work on almost all Linux/Unix operating systems.
