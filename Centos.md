@@ -35,5 +35,5 @@
 )
 * Install Apache web server on CentOS : yum install httpd
 -> [How to install Apache, PHP 7.2 and MySQL on CentOS 7.4 (LAMP)](https://www.howtoforge.com/tutorial/centos-lamp-server-apache-mysql-php/)
-
+* [HOW TO INSTALL AND SETTING UP VSFTPD ON CENTOS SERVER](http://www.servermom.org/how-to-install-and-setting-up-vsftpd-on-centos-server/535/)
 
