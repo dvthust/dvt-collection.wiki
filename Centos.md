@@ -33,3 +33,7 @@
 ### Create my own new VPS Centos 7 Step 
 * Tạo mới VPS Centos 7 Vultr -> Đổi pass user root -> Tạo thêm user mới -> Set quyền cho user mới (/usr/sbin/visudo) -> Change SSH default port and disable root login, setup login via ssh public key without password (nano /etc/ssh/sshd_config
 )
+* Install Apache web server on CentOS : yum install httpd
+-> [How to install Apache, PHP 7.2 and MySQL on CentOS 7.4 (LAMP)](https://www.howtoforge.com/tutorial/centos-lamp-server-apache-mysql-php/)
+
+
