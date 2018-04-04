@@ -1,5 +1,5 @@
 ### Useful
-[COMPLETE NEWBIE GUIDE TO BUILD CENTOS SERVER TO HOST WEBSITES](http://www.servermom.org/complete-newbie-guide-to-build-centos-server-to-host-websites/)
+* [COMPLETE NEWBIE GUIDE TO BUILD CENTOS SERVER TO HOST WEBSITES](http://www.servermom.org/complete-newbie-guide-to-build-centos-server-to-host-websites/)
 * [20 TOP MOST USED & COMMON SSH COMMANDS](http://www.servermom.org/top-most-used-common-ssh-commands/56/)
 * [USING PUTTY TO SSH TO YOUR SERVER FROM WINDOWS](http://www.servermom.org/using-putty-to-ssh-to-your-server-from-windows/46/)
 
