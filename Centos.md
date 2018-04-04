@@ -17,6 +17,7 @@
 * host all all 192.168.1.0/24 md5
 * host all all 222.254.34.0/24 md5
 * Mở port để không bị chặn bởi firewall server: nano /etc/sysconfig/iptables -> After that : service iptables restart
+* Centos warning: setlocale: LC_CTYPE: cannot change locale (UTF-8): No such file or directory : [Solved](https://gist.github.com/ibrahimlawal/bfec7092cb64d46d8f9d1fd2c0c3d9c8)
 
 ### pgsql
 * [How to Install PostgreSQL 9.4 on CentOS/RHEL 7/6/5 and Fedora 21/20/19](https://tecadmin.net/install-postgresql-on-centos-rhel-and-fedora/)
