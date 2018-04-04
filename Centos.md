@@ -7,7 +7,9 @@
 * uname -a : command will display your Linux system’s OS type. This is the universal command and it will work on almost all Linux/Unix operating systems.
 * cat /etc/centos-release : Command to check centOS version
 
-
+### Tutorial
+* [How to open a port in the firewall on CentOS or RHEL](http://ask.xmodulo.com/open-port-firewall-centos-rhel.html)
+* [SSH Passwordless Login Using SSH Keygen in 5 Easy Steps](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
 
 ### Issue
 * [Home How To GuideHow to Resolve Another app is currently holding the yum lock; waiting for it to exit… How to Resolve Another app is currently holding the yum lock; waiting for it to exit… ](http://www.ehowstuff.com/how-to-resolve-another-app-is-currently-holding-the-yum-lock-waiting-for-it-to-exit/)
@@ -18,6 +20,10 @@
 * host all all 222.254.34.0/24 md5
 * Mở port để không bị chặn bởi firewall server: nano /etc/sysconfig/iptables -> After that : service iptables restart
 * Centos warning: setlocale: LC_CTYPE: cannot change locale (UTF-8): No such file or directory : [Solved](https://gist.github.com/ibrahimlawal/bfec7092cb64d46d8f9d1fd2c0c3d9c8)
+* [PermitRootLogin is without effect if the AllowUsers directive is used. ](https://superuser.com/questions/424257/sshd-config-allowusers-should-root-be-allowed/424259)
+
+# Centos 7
+
 
 ### pgsql
 * [How to Install PostgreSQL 9.4 on CentOS/RHEL 7/6/5 and Fedora 21/20/19](https://tecadmin.net/install-postgresql-on-centos-rhel-and-fedora/)
