@@ -46,4 +46,4 @@ $ firewall-cmd --zone=public --permanent --add-service=ftp
 $ firewall-cmd --reload
 
 * Pem file chính là public key ssh : [Convert id_rsa to pem file](https://gist.github.com/mingfang/4aba327add0807fa5e7f)
-
+* [Install Redis Cache](https://linode.com/docs/databases/redis/install-and-configure-redis-on-centos-7/)
