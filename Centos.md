@@ -30,3 +30,6 @@
 * [How to upgrade postgresql 8.4 to 9.4](http://dba.stackexchange.com/questions/98144/how-to-upgrade-postgresql-8-4-to-9-4)[How To Install and Use PostgreSQL on CentOS 6](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-centos-6)
 * 
 
+### Create my own new VPS Centos 7 Step 
+* Tạo mới VPS Centos 7 Vultr -> Đổi pass user root -> Tạo thêm user mới -> Set quyền cho user mới (/usr/sbin/visudo) -> Change SSH default port and disable root login, setup login via ssh public key without password (nano /etc/ssh/sshd_config
+)
