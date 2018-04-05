@@ -49,5 +49,5 @@ $ firewall-cmd --reload
 * [Install Redis Cache](https://linode.com/docs/databases/redis/install-and-configure-redis-on-centos-7/)
 * Setup new website : [Host multiple websites on Apache in CentOS](https://www.mysysadmintips.com/linux/servers/586-host-multiple-websites-on-apache-in-centos)
 - change the ownership of these directories to the Apache user : $ sudo chown -R apache:apache /var/www/example.com
-
+* [How to Secure Apache with Let's Encrypt on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-centos-7)
 
