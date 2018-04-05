@@ -47,3 +47,7 @@ $ firewall-cmd --reload
 
 * Pem file chính là public key ssh : [Convert id_rsa to pem file](https://gist.github.com/mingfang/4aba327add0807fa5e7f)
 * [Install Redis Cache](https://linode.com/docs/databases/redis/install-and-configure-redis-on-centos-7/)
+* Setup new website : [Host multiple websites on Apache in CentOS](https://www.mysysadmintips.com/linux/servers/586-host-multiple-websites-on-apache-in-centos)
+- change the ownership of these directories to the Apache user : $ sudo chown -R apache:apache /var/www/example.com
+
+
