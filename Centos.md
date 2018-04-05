@@ -22,6 +22,7 @@
 * Mở port để không bị chặn bởi firewall server: nano /etc/sysconfig/iptables -> After that : service iptables restart
 * Centos warning: setlocale: LC_CTYPE: cannot change locale (UTF-8): No such file or directory : [Solved](https://gist.github.com/ibrahimlawal/bfec7092cb64d46d8f9d1fd2c0c3d9c8)
 * [PermitRootLogin is without effect if the AllowUsers directive is used. ](https://superuser.com/questions/424257/sshd-config-allowusers-should-root-be-allowed/424259)
+* [laravel the requested url was not found on this server](https://stackoverflow.com/questions/28242495/laravel-the-requested-url-was-not-found-on-this-server)
 
 # Centos 7
 
@@ -51,3 +52,4 @@ $ firewall-cmd --reload
 - change the ownership of these directories to the Apache user : $ sudo chown -R apache:apache /var/www/example.com
 * [How to Secure Apache with Let's Encrypt on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-centos-7)
 
+***
