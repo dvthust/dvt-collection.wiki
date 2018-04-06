@@ -8,3 +8,6 @@
 * [CakePHP3: Easy model searching](https://github.com/FriendsOfCake/search)
 * [CakePHP3: A view class for generating CSV](https://github.com/FriendsOfCake/cakephp-csvview)
 * [Debug Toolbar for CakePHP applications.](https://github.com/cakephp/debug_kit)
+
+### CakePHP3
+* [SENDING EMAILS IN CAKEPHP3 USING MAIL CLASS](https://www.discussdesk.com/sending-emails-in-cakephp3-using-mail-class.htm)
