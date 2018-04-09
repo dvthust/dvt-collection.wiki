@@ -22,6 +22,7 @@
 * [VueJs Cheat Sheet](https://dmytrish.net/lib/notes/vuejs.html)
 * [Vuejs Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 * [Vuetable-2 - data table simplify!](https://github.com/ratiw/vuetable-2)
+* [NHỮNG SAI LẦM NGƯỜI MỚI HỌC VUE CẦN TRÁNH](https://ehkoo.com/bai-viet/nhung-sai-lam-nguoi-moi-hoc-vue-can-tranh)
 
 ### Resource
 * [https://www.creative-tim.com/product/vue-paper-dashboard](https://cristijora.github.io/vue-paper-dashboard/#/admin/notifications)
@@ -30,4 +31,15 @@
 ### VueJs Style Guide
 * [Vuejs Style Guide](https://vue-style-guide-dev.surge.sh/v2/guide/style-guide.html)
 * [Vue.js Component Style Guide](https://pablohpsilva.github.io/vuejs-component-style-guide/#/)
+
+### An Introduction to Vuejs
+* Introduction to Vuejs
+- What's Vuejs ?
+- [Comparison with Other Frameworks](https://vuejs.org/v2/guide/comparison.html)
++ [Lý Do nào khiến Vue.js “Ăn Đứt” React.js?](https://techtalk.vn/ly-do-nao-khien-vue-js-an-dut-react-js.html)
+
+
+
+* [Khi nào nên sử dụng VueJS cho các dự án web ?](https://medium.com/@buihuycuong/khi-n%C3%A0o-n%C3%AAn-s%E1%BB%AD-d%E1%BB%A5ng-vuejs-cho-c%C3%A1c-d%E1%BB%B1-%C3%A1n-web-6299f3599f90) 
+
 
