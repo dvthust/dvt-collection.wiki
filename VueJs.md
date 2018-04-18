@@ -32,6 +32,9 @@
 * [Vuejs Style Guide](https://vue-style-guide-dev.surge.sh/v2/guide/style-guide.html)
 * [Vue.js Component Style Guide](https://pablohpsilva.github.io/vuejs-component-style-guide/#/)
 
+### Vue note 
+- Computed properties có cơ chế cache khác với methods. 
+
 ### An Introduction to Vuejs
 * Introduction to Vuejs
 - What's Vuejs ?
