@@ -25,6 +25,8 @@
 * [NHỮNG SAI LẦM NGƯỜI MỚI HỌC VUE CẦN TRÁNH](https://ehkoo.com/bai-viet/nhung-sai-lam-nguoi-moi-hoc-vue-can-tranh)
 
 ### Resource
+* [VueJS 2 Tutorial - Youtube](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa)
+* [Learn Vue 2: Step By Step - Laracast](https://laracasts.com/series/learn-vue-2-step-by-step/episodes/1)
 * [https://www.creative-tim.com/product/vue-paper-dashboard](https://cristijora.github.io/vue-paper-dashboard/#/admin/notifications)
 * [Announcing Vuedo - Blog: An open source project built with Laravel and Vue.js.](https://m.dotdev.co/announcing-vuedo-an-open-source-project-built-with-laravel-and-vue-js-84f371409401) 
 
