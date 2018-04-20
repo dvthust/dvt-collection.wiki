@@ -34,6 +34,10 @@
 * [Vuejs Style Guide](https://vue-style-guide-dev.surge.sh/v2/guide/style-guide.html)
 * [Vue.js Component Style Guide](https://pablohpsilva.github.io/vuejs-component-style-guide/#/)
 
+### Demo
+* [TodoMVC Example](https://vuejs.org/v2/examples/todomvc.html)
+* [Build a To-Do App with Vue.js 2](https://scotch.io/tutorials/build-a-to-do-app-with-vue-js-2)
+
 ### Vue note 
 - Computed properties có cơ chế cache khác với methods.
 - v-if vs v-show : element luôn được render ko quan tâm đến điều kiện. prefer v-show if you need to toggle something very often, and prefer v-if if the condition is unlikely to change at runtime. 
