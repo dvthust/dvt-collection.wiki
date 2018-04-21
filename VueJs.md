@@ -37,7 +37,6 @@
 
 ### Demo
 * [TodoMVC Example](https://vuejs.org/v2/examples/todomvc.html)
-* [Build a To-Do App with Vue.js 2](https://scotch.io/tutorials/build-a-to-do-app-with-vue-js-2)
 * [Build an Online Shop with Vue](https://scotch.io/courses/build-an-online-shop-with-vue)
 
 ### Vue note 
