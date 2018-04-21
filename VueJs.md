@@ -7,6 +7,7 @@
 * [Computed helpers for Vue apps](https://github.com/michalsnik/vue-computed-helpers)
 
 ### Article
+[CSSTrick - Learning Vue : A five-part series introducing the JavaScript framework Vue](https://css-tricks.com/guides/vue/)
 * [Laravel VueJS](https://learninglaravel.net/topics/vuejs?page=3)
 * [Vue.js 2.2 Complete API Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 
