@@ -24,6 +24,7 @@
 * [Vuejs Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 * [Vuetable-2 - data table simplify!](https://github.com/ratiw/vuetable-2)
 * [NHỮNG SAI LẦM NGƯỜI MỚI HỌC VUE CẦN TRÁNH](https://ehkoo.com/bai-viet/nhung-sai-lam-nguoi-moi-hoc-vue-can-tranh)
+* [ES6 import using at ('@') sign in path in a vue.js project using Webpack](https://stackoverflow.com/questions/42749973/es6-import-using-at-sign-in-path-in-a-vue-js-project-using-webpack)
 
 ### Resource
 * [VueJS 2 Tutorial - Youtube](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa)
