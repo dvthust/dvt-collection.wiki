@@ -3,7 +3,7 @@
 
 
 ### Plugins
-* [Vee-Validate Simple Vue.js input validation plugin](https://github.com/baianat/vee-validate)
+* [Vee-Validate Simple Vue.js input validation plugin](https://github.com/baianat/vee-validate) . [Docs](http://vee-validate.logaretm.com/)
 * [Material Component Framework for Vue.js 2 https://vuetifyjs.com](https://github.com/vuetifyjs/vuetify)
 * [Computed helpers for Vue apps](https://github.com/michalsnik/vue-computed-helpers)
 
