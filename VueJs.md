@@ -8,6 +8,7 @@
 * [Computed helpers for Vue apps](https://github.com/michalsnik/vue-computed-helpers)
 
 ### Article
+* [What is Vue.js and What are its Advantages](https://hackernoon.com/what-is-vue-js-and-what-are-its-advantages-4071b7c7993d)
 * [Giới thiệu framework Vue.js](https://allaravel.com/tutorials/vuejs-framework/gioi-thieu-framework-vue-js/)
 * [CSSTrick - Learning Vue : A five-part series introducing the JavaScript framework Vue](https://css-tricks.com/guides/vue/)
 * [Laravel VueJS](https://learninglaravel.net/topics/vuejs?page=3)
