@@ -13,6 +13,7 @@
 * [CSSTrick - Learning Vue : A five-part series introducing the JavaScript framework Vue](https://css-tricks.com/guides/vue/)
 * [Laravel VueJS](https://learninglaravel.net/topics/vuejs?page=3)
 * [Vue.js 2.2 Complete API Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
+* [Tại sao dùng VueX ?](https://allaravel.com/tutorials/vuejs-framework/tai-sao-dung-vuex/)
 
 ### Tutorial
 * [Vue JS 2 Tutorial Video](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa) - [Soure](https://github.com/iamshaunjp/vuejs-playlist)
