@@ -18,6 +18,9 @@
 [Understanding the Virtual DOM](https://codingexplained.com/coding/front-end/vue-js/understanding-virtual-dom)
 * [Computed property và watcher trong vue.js](https://toidicode.com/computed-property-va-watcher-trong-vue-js-319.html)
 
+### Vuex
+* [Managing Your Vue.js Application’s State with Vuex ](https://morningstar.engineering/managing-your-vue-js-applications-state-with-vuex-part-1-355514a7b710)
+
 ### Tutorial
 * [Vue JS 2 Tutorial Video](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa) - [Soure](https://github.com/iamshaunjp/vuejs-playlist)
 * [Learn Vue 2: Step By Step - Laracast](https://laracasts.com/series/learn-vue-2-step-by-step)
