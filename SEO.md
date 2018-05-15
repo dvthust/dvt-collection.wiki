@@ -1,7 +1,7 @@
 * [The Wonderful World of SEO Meta Tags ](https://moz.com/blog/seo-meta-tags)
 
 ### Article
-*[[SEO Web] Thêm trang web vào bộ máy tìm kiếm google mới nhất 2014](https://kungfuphp.com/seo-a-z/seo-web-trang-web-vao-bo-may-tim-kiem-google-moi-nhat-2014.html)
+* [[SEO Web] Thêm trang web vào bộ máy tìm kiếm google mới nhất 2014](https://kungfuphp.com/seo-a-z/seo-web-trang-web-vao-bo-may-tim-kiem-google-moi-nhat-2014.html)
 [[SEO Web] Hướng dẫn sử dụng bộ công cụ google webmaster toàn tập](https://kungfuphp.com/seo-a-z/seo-web-huong-dan-su-dung-bo-cong-cu-google-webmaster-toan-tap-2014.html)
 
 ### Laravel Application
