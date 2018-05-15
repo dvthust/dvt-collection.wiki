@@ -1,5 +1,12 @@
 * [The Wonderful World of SEO Meta Tags ](https://moz.com/blog/seo-meta-tags)
 
+### Article
+*[[SEO Web] Thêm trang web vào bộ máy tìm kiếm google mới nhất 2014](https://kungfuphp.com/seo-a-z/seo-web-trang-web-vao-bo-may-tim-kiem-google-moi-nhat-2014.html)
+[[SEO Web] Hướng dẫn sử dụng bộ công cụ google webmaster toàn tập](https://kungfuphp.com/seo-a-z/seo-web-huong-dan-su-dung-bo-cong-cu-google-webmaster-toan-tap-2014.html)
+
 ### Laravel Application
 * [Tạo sitemap - sơ đồ web cho website laravel.](https://viblo.asia/p/tao-sitemap-so-do-web-cho-website-laravel-JQVGVZOlGyd)
 [A not so simple sitemap generator for Laravel - Laravelium/laravel-sitemap](https://github.com/Laravelium/laravel-sitemap)
+
+###.htaccess
+* [htaccess là gì ? tại sao nói làm chủ htaccess, làm chủ cuộc chơi](https://kungfuphp.com/tong-hop-php/htaccess-la-gi-tai-sao-noi-lam-chu-htaccess-lam-chu-cuoc-choi.html)
