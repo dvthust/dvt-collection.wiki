@@ -5,3 +5,4 @@
 Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể convert thành file mp4.
 
 - [APNS & GCM Online Testing](http://apns-gcm.bryantan.info/)
+* [Discover web technologies](https://pentest-tools.com/information-gathering/website-reconnaissance-discover-web-application-technologies)
