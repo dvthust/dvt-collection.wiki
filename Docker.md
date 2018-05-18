@@ -3,6 +3,9 @@
 * [How To Setup Laravel In Docker Container](https://appdividend.com/2018/04/12/how-to-setup-laravel-in-docker-container/) - [Laradock ](http://laradock.io/)
 * [Find the dependent child images on Docker](https://gist.github.com/Siva-Charan/db7bd84ad2ca2b0779d87a75e6bb4176)
 
+### Tips & Tricks
+* Setup Laradock for multi project : Đổi các file conf trong nginx/sites, mặc định thư mục /var/www của các file conf trong nginx/sites sẽ trỏ tới thư mục chứa laradock repository, chú ý đổi đoạn root cho phù hợp.
+
 ### Docker command
 * docker restart $(docker ps -a -q) : Restart all current running containers.
 * docker ps : shows only currently running containers.
