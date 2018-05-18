@@ -4,6 +4,7 @@
 * [Find the dependent child images on Docker](https://gist.github.com/Siva-Charan/db7bd84ad2ca2b0779d87a75e6bb4176)
 
 ### Docker command
+* docker restart $(docker ps -a -q) : Restart all current running containers.
 * docker ps : shows only currently running containers.
 * docker ps -a : list all docker containers.
 * docker images : lists all the images on your local system
