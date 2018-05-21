@@ -5,6 +5,7 @@
 
 ### Tips & Tricks
 * Setup Laradock for multi project : Đổi các file conf trong nginx/sites, mặc định thư mục /var/www của các file conf trong nginx/sites sẽ trỏ tới thư mục chứa laradock repository, chú ý đổi đoạn root cho phù hợp.
+* [OS X: How to Convert a Terminal Command Into a Double-Clickable Desktop File](https://www.macobserver.com/tmo/article/os-x-how-to-convert-a-terminal-command-into-a-double-clickable-desktop-file)
 
 ### Docker command
 * docker restart $(docker ps -a -q) : Restart all current running containers.
