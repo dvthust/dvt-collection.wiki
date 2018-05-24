@@ -89,6 +89,10 @@ Laravel
 * [APIs and Laravel: Part 2— JWT Tymon](https://medium.com/@3lpsy/apis-and-laravel-part-2-jwt-tymon-3e7f365af81c)
 * [Where to Store your JWTs – Cookies vs HTML5 Web Storage](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage)
 
+### OAuth2
+* [ The OAuth 2.0 Authorization Framework](https://tools.ietf.org/html/rfc6749)
+* [Which OAuth 2.0 grant should I implement?](https://oauth2.thephpleague.com/authorization-server/which-grant/)
+
 ### Starter Kit - Boilerplate
 * [Laravel Roles Permissions Admin - Spatie version](https://github.com/LaravelDaily/laravel-roles-permissions-manager)
 * [Laravel Roles Permissions Admin - Bouncer version](https://github.com/LaravelDaily/laravel-roles-permissions-bouncer)
