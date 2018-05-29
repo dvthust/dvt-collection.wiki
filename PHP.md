@@ -10,3 +10,4 @@
 
 ### PHP Data Crawler
 * [PHP Simple HTML DOM Parser](http://simplehtmldom.sourceforge.net/)
+* [PHP Simple HTML DOM Parser adaptation for Composer and PSR-0](https://github.com/sunra/php-simple-html-dom-parser)
