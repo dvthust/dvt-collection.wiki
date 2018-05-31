@@ -6,3 +6,4 @@ Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể co
 
 - [APNS & GCM Online Testing](http://apns-gcm.bryantan.info/)
 * [Discover web technologies](https://pentest-tools.com/information-gathering/website-reconnaissance-discover-web-application-technologies)
+* [REST Resource Naming Guide](https://restfulapi.net/resource-naming/)
