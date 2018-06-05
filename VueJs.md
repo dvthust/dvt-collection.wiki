@@ -46,7 +46,7 @@
 
 ### VueJs Style Guide
 * [Vuejs Style Guide](https://vue-style-guide-dev.surge.sh/v2/guide/style-guide.html)
-* [Vue.js Component Style Guide](https://pablohpsilva.github.io/vuejs-component-style-guide/#/)
+* [Vue.js Component Style Guide](https://vuejs-templates.github.io/webpack/structure.html)
 
 ### Demo
 * [TodoMVC Example](https://vuejs.org/v2/examples/todomvc.html)
