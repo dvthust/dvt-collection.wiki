@@ -17,6 +17,7 @@
 * [Tìm hiểu về vòng đời thực thể trong Vue.js](https://allaravel.com/tutorials/vuejs-framework/tim-hieu-ve-vong-doi-thuc-the-trong-vue-js/)
 [Understanding the Virtual DOM](https://codingexplained.com/coding/front-end/vue-js/understanding-virtual-dom)
 * [Computed property và watcher trong vue.js](https://toidicode.com/computed-property-va-watcher-trong-vue-js-319.html)
+* [Accessing the DOM in Vue.js with $refs](https://codingexplained.com/coding/front-end/vue-js/accessing-dom-refs)
 
 ### Vuex
 * [Managing Your Vue.js Application’s State with Vuex ](https://morningstar.engineering/managing-your-vue-js-applications-state-with-vuex-part-1-355514a7b710)
