@@ -45,6 +45,7 @@
 * [Announcing Vuedo - Blog: An open source project built with Laravel and Vue.js.](https://m.dotdev.co/announcing-vuedo-an-open-source-project-built-with-laravel-and-vue-js-84f371409401) 
 
 ### VueJs Style Guide
+* [Official Vuejs Style Guide](https://vuejs.org/v2/style-guide/)
 * [Vuejs Style Guide](https://vue-style-guide-dev.surge.sh/v2/guide/style-guide.html)
 * [Vue.js Component Style Guide](https://vuejs-templates.github.io/webpack/structure.html)
 * [How to Structure a Vue.js Project](https://itnext.io/how-to-structure-a-vue-js-project-29e4ddc1aeeb)
