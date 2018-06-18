@@ -48,6 +48,7 @@
 * [Vuejs Style Guide](https://vue-style-guide-dev.surge.sh/v2/guide/style-guide.html)
 * [Vue.js Component Style Guide](https://vuejs-templates.github.io/webpack/structure.html)
 * [How to Structure a Vue.js Project](https://itnext.io/how-to-structure-a-vue-js-project-29e4ddc1aeeb)
+* [Vuejs Application Structure](https://vuex.vuejs.org/guide/structure.html)
 
 ### Demo
 * [TodoMVC Example](https://vuejs.org/v2/examples/todomvc.html)
