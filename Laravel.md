@@ -82,6 +82,11 @@ Laravel
 * [Laravel Health Panel](https://github.com/antonioribeiro/health)
 * [SEOTools - SEO Tools for Laravel and Lumen](https://github.com/artesaos/seotools)
 
+### Crawler
+* [A Laravel wrapper for CrawlerDetect - the web crawler detection library](https://github.com/JayBizzle/Laravel-Crawler-Detect)
+* [DomCrawler](https://symfony.com/components/DomCrawler) | [api](http://api.symfony.com/3.3/Symfony/Component/DomCrawler/Form.html)
+* [Image Scraping with Symfony’s DomCrawler Related Topics:](https://www.sitepoint.com/image-scraping-symfonys-domcrawler/)
+
 ### Model Binding
 [Cleaner Laravel Controllers with Route Model Binding](https://scotch.io/tutorials/cleaner-laravel-controllers-with-route-model-binding)
 
