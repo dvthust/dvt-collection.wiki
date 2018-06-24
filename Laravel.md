@@ -86,6 +86,7 @@ Laravel
 * [A Laravel wrapper for CrawlerDetect - the web crawler detection library](https://github.com/JayBizzle/Laravel-Crawler-Detect)
 * [DomCrawler](https://symfony.com/components/DomCrawler) | [api](http://api.symfony.com/3.3/Symfony/Component/DomCrawler/Form.html)
 * [Image Scraping with Symfony’s DomCrawler Related Topics:](https://www.sitepoint.com/image-scraping-symfonys-domcrawler/)
+* [PHP Simple HTML DOM Parser](http://simplehtmldom.sourceforge.net/)
 
 ### Model Binding
 [Cleaner Laravel Controllers with Route Model Binding](https://scotch.io/tutorials/cleaner-laravel-controllers-with-route-model-binding)
