@@ -9,6 +9,7 @@
 * Jquery Confirm https://github.com/craftpip/jquery-confirm
 * Reveal CSS animation as you scroll down a page http://mynameismatthieu.com/WOW/
 * [Rating plugin for jQuery.](https://github.com/gjunge/rateit.js)
+* [jRating plugin](https://www.jqueryscript.net/other/Flexible-Star-Rating-System-with-jQuery-jRating.html)
 * [jQuery Responsive Carousel](https://github.com/OwlCarousel2/OwlCarousel2)
 * [Easy to use, Element Printing Plugin for jQuery http://doersguild.github.io/jQuery.print](https://github.com/DoersGuild/jQuery.print)
 * [Video.js - open source HTML5 & Flash video player http://www.videojs.com](https://github.com/videojs/video.js)
