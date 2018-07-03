@@ -51,5 +51,6 @@ $ firewall-cmd --reload
 * Setup new website : [Host multiple websites on Apache in CentOS](https://www.mysysadmintips.com/linux/servers/586-host-multiple-websites-on-apache-in-centos)
 - change the ownership of these directories to the Apache user : $ sudo chown -R apache:apache /var/www/example.com
 * [How to Secure Apache with Let's Encrypt on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-centos-7)
+* [ How To Set Up Automatic Deployment with Git with a VPS](https://www.digitalocean.com/community/tutorials/how-to-set-up-automatic-deployment-with-git-with-a-vps)
 
 ***
