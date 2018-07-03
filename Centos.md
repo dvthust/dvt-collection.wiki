@@ -52,5 +52,5 @@ $ firewall-cmd --reload
 - change the ownership of these directories to the Apache user : $ sudo chown -R apache:apache /var/www/example.com
 * [How to Secure Apache with Let's Encrypt on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-centos-7)
 * [ How To Set Up Automatic Deployment with Git with a VPS](https://www.digitalocean.com/community/tutorials/how-to-set-up-automatic-deployment-with-git-with-a-vps)
-* [How to Enable SSL and Remote Connections for MySQL on CentOS 7](https://www.howtoforge.com/tutorial/how-to-enable-ssl-and-remote-connections-for-mysql-on-centos-7/)
+* [How to Enable SSL and Remote Connections for MySQL on CentOS 7](https://www.howtoforge.com/tutorial/how-to-enable-ssl-and-remote-connections-for-mysql-on-centos-7/) (Open port 3306, Different hostname)
 ***
