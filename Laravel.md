@@ -122,3 +122,6 @@ Laravel
 
 ### Laravel Style Guide
 * [Laravel Blade Style Guide](https://github.com/tightenco/blade-style-guide)
+
+### Cache
+* [Caches responses as static files on disk for lightning fast page loads.](https://github.com/JosephSilber/page-cache#using-the-middleware)
