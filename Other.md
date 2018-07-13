@@ -12,6 +12,7 @@ Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể co
 * [ Tăng tốc website – Nén bằng Gzip](https://www.hostinger.vn/huong-dan/tang-toc-website-nen-bang-gzip/)
 * [Leverage browser caching](https://varvy.com/pagespeed/leverage-browser-caching.html)
 * [Apache PageSpeed (Incubating)](https://www.modpagespeed.com/doc/download)
+* [Find out if Google's mod_pagespeed is working on your site](https://jamiegoodwin.uk/how-to-find-out-if-googles-mod_pagespeed-is-working-on-your-site/)
 
 ### Crawl Data
 * [[Nodejs] Dùng selenium, cheerio để crawl dữ liệu](https://viblo.asia/p/nodejs-dung-selenium-cheerio-de-crawl-du-lieu-4dbZNDGq5YM)
