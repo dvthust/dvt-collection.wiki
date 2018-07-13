@@ -7,7 +7,10 @@ Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể co
 - [APNS & GCM Online Testing](http://apns-gcm.bryantan.info/)
 * [Discover web technologies](https://pentest-tools.com/information-gathering/website-reconnaissance-discover-web-application-technologies)
 * [REST Resource Naming Guide](https://restfulapi.net/resource-naming/)
+
+### Web Performance
 * [ Tăng tốc website – Nén bằng Gzip](https://www.hostinger.vn/huong-dan/tang-toc-website-nen-bang-gzip/)
+* [Leverage browser caching](https://varvy.com/pagespeed/leverage-browser-caching.html)
 
 ### Crawl Data
 * [[Nodejs] Dùng selenium, cheerio để crawl dữ liệu](https://viblo.asia/p/nodejs-dung-selenium-cheerio-de-crawl-du-lieu-4dbZNDGq5YM)
