@@ -51,6 +51,7 @@ Laravel
 * [How to use eChart in Laravel 5.5 ](http://krissanawat.com/2017/09/24/use-echart-laravel-5-5/?fb_node=342987825830802)
 * [Easy creation of slugs for your Eloquent models in Laravel](https://github.com/cviebrock/eloquent-sluggable)
 * [Plug n play avatar, turn name, email, and any other string into beautiful avatar, effortless. ](https://github.com/laravolt/avatar )
+* [Laravel Page Speed - Package to optimize your site automatically which results in a 35%+ optimization](https://github.com/renatomarinho/laravel-page-speed)
 
 ### Laravel Mix
 * [Laravel Mix Documentation](https://github.com/JeffreyWay/laravel-mix/tree/master/docs)
