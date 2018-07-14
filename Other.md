@@ -14,6 +14,7 @@ Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể co
 * [Apache PageSpeed (Incubating)](https://www.modpagespeed.com/doc/download)
 * [Find out if Google's mod_pagespeed is working on your site](https://jamiegoodwin.uk/how-to-find-out-if-googles-mod_pagespeed-is-working-on-your-site/)
 * [Fix Leverage Browser Caching Warning](https://www.keycdn.com/blog/leverage-browser-caching/)
+* [HOW TO CLEAR GOOGLE MOD_PAGESPEED CACHE ON YOUR SERVER](https://haloseeker.com/how-to-clear-google-mod_pagespeed-cache-on-your-server/)
 
 ### Crawl Data
 * [[Nodejs] Dùng selenium, cheerio để crawl dữ liệu](https://viblo.asia/p/nodejs-dung-selenium-cheerio-de-crawl-du-lieu-4dbZNDGq5YM)
