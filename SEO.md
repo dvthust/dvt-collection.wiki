@@ -1,4 +1,6 @@
+* [How Google Search Works](https://support.google.com/webmasters/answer/70897)
 * [The Wonderful World of SEO Meta Tags ](https://moz.com/blog/seo-meta-tags)
+* [Webmaster Guidelines](https://support.google.com/webmasters/answer/35769)
 
 ### Article
 * [[SEO Web] Thêm trang web vào bộ máy tìm kiếm google mới nhất 2014](https://kungfuphp.com/seo-a-z/seo-web-trang-web-vao-bo-may-tim-kiem-google-moi-nhat-2014.html)
