@@ -1,0 +1,1 @@
+[Hướng dẫn đăng ký Payoneer để nhận $25 miễn phí (Update mới nhất theo chính sách mới Payoneer 2018)](https://kiemtiencenter.com/huong-dan-dang-ky-payoneer-de-nhan-25-mien-phi/)
