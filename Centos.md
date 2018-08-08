@@ -54,5 +54,5 @@ $ firewall-cmd --reload
 * [ How To Set Up Automatic Deployment with Git with a VPS](https://www.digitalocean.com/community/tutorials/how-to-set-up-automatic-deployment-with-git-with-a-vps)
 * [How to Enable SSL and Remote Connections for MySQL on CentOS 7](https://www.howtoforge.com/tutorial/how-to-enable-ssl-and-remote-connections-for-mysql-on-centos-7/) (Open port 3306, Different hostname)
 ***
-
+* [How To Redirect www to Non-www with Apache on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-redirect-www-to-non-www-with-apache-on-centos-7)
 * [How to install Node.js and npm on CentOS 7](https://www.rosehosting.com/blog/how-to-install-node-js-and-npm-on-centos-7/)
