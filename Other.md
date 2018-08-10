@@ -18,6 +18,7 @@ Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể co
 * [Lazy-Loading Disqus Comments](https://css-tricks.com/lazy-loading-disqus-comments/)
 * [Multi-layer caching with PHP, Redis and APC](http://leohetsch.com/multi-layer-cache-php-redis-apc/)
 * [Store and retrieve values, using different/multiple storage backends](https://github.com/ICanBoogie/Storage)
+* [PHP Caching to Speed up Dynamically Generated Sites](https://www.linkedin.com/pulse/php-caching-speed-up-dynamically-generated-sites-akram-abbasi)
 
 ### Crawl Data
 * [[Nodejs] Dùng selenium, cheerio để crawl dữ liệu](https://viblo.asia/p/nodejs-dung-selenium-cheerio-de-crawl-du-lieu-4dbZNDGq5YM)
