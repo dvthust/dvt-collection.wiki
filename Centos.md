@@ -58,4 +58,4 @@ $ firewall-cmd --reload
 * [How to install Node.js and npm on CentOS 7](https://www.rosehosting.com/blog/how-to-install-node-js-and-npm-on-centos-7/)
 
 ### VPS 
-[Hướng dẫn quản lý VPS ở Vultr](https://hocvps.com/huong-dan-quan-ly-vps-o-vultr/)
+* [Hướng dẫn quản lý VPS ở Vultr](https://hocvps.com/huong-dan-quan-ly-vps-o-vultr/)
