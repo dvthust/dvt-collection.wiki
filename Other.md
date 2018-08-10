@@ -21,3 +21,8 @@ Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể co
 * [[Nodejs] Dùng selenium, cheerio để crawl dữ liệu](https://viblo.asia/p/nodejs-dung-selenium-cheerio-de-crawl-du-lieu-4dbZNDGq5YM)
 * [A guide to preventing Webscraping](https://github.com/JonasCz/How-To-Prevent-Scraping)
 * [Download video from facebook - Các web phim đã giảm 99.99% chi phí bằng Facebook](https://nhatkythuthuat.com/threads/download-video-from-facebook-cac-web-phim-da-giam-99-99-chi-phi-bang-facebook.5077/)
+
+### Startup
+* https://enasian.com/
+* https://animeflv.ru/
+* https://kissasian.es/
