@@ -59,3 +59,4 @@ $ firewall-cmd --reload
 
 ### VPS 
 * [Hướng dẫn quản lý VPS ở Vultr](https://hocvps.com/huong-dan-quan-ly-vps-o-vultr/)
+[CÁCH TẠO VPS Ở VULTR VÀ HƯỚNG DẪN QUẢN LÝ VPS CHI TIẾT](https://www.thuysys.com/providers/vultr/cach-tao-vps-o-vultr-va-huong-dan-quan-ly-vps-chi-tiet.html)
