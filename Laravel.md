@@ -55,6 +55,7 @@ Laravel
 * [Laravel Page Speed - Package to optimize your site automatically which results in a 35%+ optimization](https://github.com/renatomarinho/laravel-page-speed)
 * [Optimize images in your Laravel app ](https://github.com/spatie/laravel-image-optimizer) | [Install Corresponding Tool](https://www.tecmint.com/optimize-and-compress-jpeg-or-png-batch-images-linux-commandline/)
 * [Firewall package for Laravel applications](https://github.com/antonioribeiro/firewall)
+* [Laravel Stats Tracker](https://github.com/antonioribeiro/tracker)
 
 ### Laravel Mix
 * [Laravel Mix Documentation](https://github.com/JeffreyWay/laravel-mix/tree/master/docs)
