@@ -86,6 +86,7 @@ Laravel
 * [Laravel Excel](https://github.com/Maatwebsite/Laravel-Excel)
 * [Laravel Health Panel](https://github.com/antonioribeiro/health)
 * [SEOTools - SEO Tools for Laravel and Lumen](https://github.com/artesaos/seotools)
+* [Telegram Bot Api](https://telegram-bot-sdk.readme.io/docs)
 
 ### Crawler
 * [A Laravel wrapper for CrawlerDetect - the web crawler detection library](https://github.com/JayBizzle/Laravel-Crawler-Detect)
