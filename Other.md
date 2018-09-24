@@ -19,6 +19,8 @@ Bởi vì chỉ cần gộp đủ số lượng file .ts thì vẫn có thể co
 * [Multi-layer caching with PHP, Redis and APC](http://leohetsch.com/multi-layer-cache-php-redis-apc/)
 * [Store and retrieve values, using different/multiple storage backends](https://github.com/ICanBoogie/Storage)
 * [PHP Caching to Speed up Dynamically Generated Sites](https://www.linkedin.com/pulse/php-caching-speed-up-dynamically-generated-sites-akram-abbasi)
+* [Render Blocking Javascript](https://varvy.com/pagespeed/render-blocking.html)
+* [Defer loading javascript](https://varvy.com/pagespeed/defer-loading-javascript.html)
 
 ### Crawl Data
 * [[Nodejs] Dùng selenium, cheerio để crawl dữ liệu](https://viblo.asia/p/nodejs-dung-selenium-cheerio-de-crawl-du-lieu-4dbZNDGq5YM)
