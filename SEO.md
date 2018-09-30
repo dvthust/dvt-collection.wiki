@@ -12,6 +12,7 @@
 * [Tạo sitemap - sơ đồ web cho website laravel.](https://viblo.asia/p/tao-sitemap-so-do-web-cho-website-laravel-JQVGVZOlGyd)
 * [A not so simple sitemap generator for Laravel - Laravelium/laravel-sitemap](https://github.com/Laravelium/laravel-sitemap)
 * [SEO Tools for Laravel](https://github.com/artesaos/seotools)
+* [SEO sitemap best practices in 2018 + cheat sheet](https://blog.spotibo.com/sitemap-guide/)
 
 ###.htaccess
 * [htaccess là gì ? tại sao nói làm chủ htaccess, làm chủ cuộc chơi](https://kungfuphp.com/tong-hop-php/htaccess-la-gi-tai-sao-noi-lam-chu-htaccess-lam-chu-cuoc-choi.html)
