@@ -7,6 +7,7 @@
 * [[SEO Web] Hướng dẫn sử dụng bộ công cụ google webmaster toàn tập](https://kungfuphp.com/seo-a-z/seo-web-huong-dan-su-dung-bo-cong-cu-google-webmaster-toan-tap-2014.html)
 * [Xây dựng web đúng chuẩn SEO, đưa web lên top google](https://kungfuphp.com/seo-a-z/xay-dung-web-dung-chuan-seo-dua-web-len-top-google.html)
 * [13 lý do khiến Google không index website của bạn](http://seokool.com/13-ly-do-khien-google-khong-index-website-cua-ban/)
+* [Best practices for XML sitemaps & RSS/Atom feeds](https://webmasters.googleblog.com/2014/10/best-practices-for-xml-sitemaps-rssatom.html)
 
 ### Laravel Application
 * [Tạo sitemap - sơ đồ web cho website laravel.](https://viblo.asia/p/tao-sitemap-so-do-web-cho-website-laravel-JQVGVZOlGyd)
