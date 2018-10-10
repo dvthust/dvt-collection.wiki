@@ -9,6 +9,7 @@
 * [13 lý do khiến Google không index website của bạn](http://seokool.com/13-ly-do-khien-google-khong-index-website-cua-ban/)
 * [Best practices for XML sitemaps & RSS/Atom feeds](https://webmasters.googleblog.com/2014/10/best-practices-for-xml-sitemaps-rssatom.html)
 * [SEO Tutorial For Beginners in 2018](https://www.hobo-web.co.uk/seo-tutorial/)
+* [Bí Kĩ: 75 Tuyệt chiêu SEO cực hiệu quả trong 2018](https://gtvseo.com/thu-thuat-seo/)
 
 ### Laravel Application
 * [Tạo sitemap - sơ đồ web cho website laravel.](https://viblo.asia/p/tao-sitemap-so-do-web-cho-website-laravel-JQVGVZOlGyd)
