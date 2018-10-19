@@ -5,6 +5,8 @@
 * [Connecting to Your Linux Instance from Windows Using PuTTY](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html)
 * [Zipping and Unzipping Files under Linux](https://www.cyberciti.biz/tips/how-can-i-zipping-and-unzipping-files-under-linux.html)
 * [Howto use multiple SSH keys for password less login](https://www.cyberciti.biz/tips/linux-multiple-ssh-key-based-authentication.html)
+* [Chống download file video trên web cơ bản bằng HLS, kết hợp với Laravel](https://kipalog.com/posts/Chong-download-file-video-tren-web-co-ban-bang-HLS--ket-hop-voi-Laravel)
+* [Ghi chép về Live stream sử dụng Open sources](https://github.com/hoangdh/ghichep-StreamingVideo)
 
 ### Command
 * uname -a : command will display your Linux system’s OS type. This is the universal command and it will work on almost all Linux/Unix operating systems.
