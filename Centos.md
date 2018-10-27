@@ -34,7 +34,7 @@
 * [laravel the requested url was not found on this server](https://stackoverflow.com/questions/28242495/laravel-the-requested-url-was-not-found-on-this-server)
 
 # Centos 7
-
+* [How To Install and Use Docker on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-centos-7)
 
 ### pgsql
 * [How to Install PostgreSQL 9.4 on CentOS/RHEL 7/6/5 and Fedora 21/20/19](https://tecadmin.net/install-postgresql-on-centos-rhel-and-fedora/)
