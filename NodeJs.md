@@ -2,7 +2,7 @@
 * [Cách đơn giản để tự động restart NodeJS project với module Nodemon](https://anythingjs.com/cach-don-gian-de-tu-dong-restart-nodejs-project/)
 * [ Deploy production Node.js với PM2 và Nginx](https://blog.duyet.net/2016/04/deploy-production-nodejs-pm2-nginx.html#.WMJQbxKGPow)
 * [SocketCluster là gì? Hướng dẫn sử dụng SocketCluster](https://stackjava.com/nodejs/socketcluster-la-gi-huong-dan-su-dung-socketcluster.html)
-
+* [10 Điều Bạn Không Nên Làm Khi Chạy Ứng Dụng Nodejs Thực Tế](https://techmaster.vn/posts/34417/10-dieu-ban-khong-nen-lam-khi-chay-ung-dung-nodejs-thuc)
 
 ### Express JS
 ##### Tutorial
