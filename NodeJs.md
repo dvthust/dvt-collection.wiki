@@ -4,6 +4,10 @@
 * [SocketCluster là gì? Hướng dẫn sử dụng SocketCluster](https://stackjava.com/nodejs/socketcluster-la-gi-huong-dan-su-dung-socketcluster.html)
 * [10 Điều Bạn Không Nên Làm Khi Chạy Ứng Dụng Nodejs Thực Tế](https://techmaster.vn/posts/34417/10-dieu-ban-khong-nen-lam-khi-chay-ung-dung-nodejs-thuc)
 
+### Socket Cluster
+* 
+* [Building a chat application with SocketCluster](http://nelsonzheng.com/building-a-chat-application-with-socketcluster/)
+
 ### Express JS
 ##### Tutorial
 * [Express Web Framework (Node.js/JavaScript) Tutorial MDN](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs) - [Source](https://github.com/mdn/express-locallibrary-tutorial)
