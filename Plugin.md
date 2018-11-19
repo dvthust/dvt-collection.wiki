@@ -8,6 +8,8 @@
 * ICheck https://github.com/fronteed/iCheck/
 * Jquery Confirm https://github.com/craftpip/jquery-confirm
 * Reveal CSS animation as you scroll down a page http://mynameismatthieu.com/WOW/
+* [jQuery Raty - A Star Rating Plugin ](https://github.com/wbotelhos/raty)
+* [jQuery Raty A Star Rating Plugin](https://www.csie.ntu.edu.tw/~b99902025/test/raty/demo/test.html)
 * [Rating plugin for jQuery.](https://github.com/gjunge/rateit.js)
 * [jRating plugin](https://www.jqueryscript.net/other/Flexible-Star-Rating-System-with-jQuery-jRating.html)
 * [jQuery Responsive Carousel](https://github.com/OwlCarousel2/OwlCarousel2)
