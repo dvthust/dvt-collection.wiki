@@ -57,6 +57,7 @@ Laravel
 * [Optimize images in your Laravel app ](https://github.com/spatie/laravel-image-optimizer) | [Install Corresponding Tool](https://www.tecmint.com/optimize-and-compress-jpeg-or-png-batch-images-linux-commandline/)
 * [Firewall package for Laravel applications](https://github.com/antonioribeiro/firewall)
 * [Laravel Stats Tracker](https://github.com/antonioribeiro/tracker)
+* [Laravel WebSockets](https://docs.beyondco.de/laravel-websockets/)
 
 ### Laravel Mix
 * [Laravel Mix Documentation](https://github.com/JeffreyWay/laravel-mix/tree/master/docs)
