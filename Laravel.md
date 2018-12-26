@@ -133,3 +133,6 @@ Laravel
 
 ### Cache
 * [Caches responses as static files on disk for lightning fast page loads.](https://github.com/JosephSilber/page-cache#using-the-middleware)
+
+### Tips 
+* [How to fix Error: laravel.log could not be opened?](https://stackoverflow.com/questions/23411520/how-to-fix-error-laravel-log-could-not-be-opened/23412543)
