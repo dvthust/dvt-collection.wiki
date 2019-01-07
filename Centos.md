@@ -32,6 +32,8 @@
 * Centos warning: setlocale: LC_CTYPE: cannot change locale (UTF-8): No such file or directory : [Solved](https://gist.github.com/ibrahimlawal/bfec7092cb64d46d8f9d1fd2c0c3d9c8)
 * [PermitRootLogin is without effect if the AllowUsers directive is used. ](https://superuser.com/questions/424257/sshd-config-allowusers-should-root-be-allowed/424259)
 * [laravel the requested url was not found on this server](https://stackoverflow.com/questions/28242495/laravel-the-requested-url-was-not-found-on-this-server)
+* [How To Enable Or Disable SELinux In CentOS/RHEL 7](https://www.rootusers.com/how-to-enable-or-disable-selinux-in-centos-rhel-7/) - (laravel.log Permission denied)
+
 
 # Centos 7
 * [How To Install and Use Docker on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-centos-7)
