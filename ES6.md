@@ -5,6 +5,8 @@
 * [Promise in Javascript ES6](http://freetuts.net/tim-hieu-promise-trong-javascript-es6-620.html)
 * [You Don't Know JS: ES6 & Beyond](https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20%26%20beyond)
 
+### Article
+* [TẤT TẦN TẬT VỀ PROMISE VÀ ASYNC/AWAIT](https://ehkoo.com/bai-viet/tat-tan-tat-ve-promise-va-async-await)
 
 ### Tips & Tricks
 * [An Introduction about ES6 Module](https://strongloop.com/strongblog/an-introduction-to-javascript-es6-modules/)
