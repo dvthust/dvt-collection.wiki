@@ -69,4 +69,5 @@
 
 * [Khi nào nên sử dụng VueJS cho các dự án web ?](https://medium.com/@buihuycuong/khi-n%C3%A0o-n%C3%AAn-s%E1%BB%AD-d%E1%BB%A5ng-vuejs-cho-c%C3%A1c-d%E1%BB%B1-%C3%A1n-web-6299f3599f90) 
 
-
+### Nuxt 
+*[Nuxt.js Tutorials | VueJS on Steroids](https://www.youtube.com/playlist?list=PL1jmMFbLDfgVLNGXB5C5mb_qaaxGs_S-V)
