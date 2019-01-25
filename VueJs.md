@@ -71,4 +71,4 @@
 
 ### Nuxt 
 * [Awesome Nuxt](https://github.com/nuxt-community/awesome-nuxt)
-*[Nuxt.js Tutorials | VueJS on Steroids](https://www.youtube.com/playlist?list=PL1jmMFbLDfgVLNGXB5C5mb_qaaxGs_S-V)
+* [Nuxt.js Tutorials | VueJS on Steroids](https://www.youtube.com/playlist?list=PL1jmMFbLDfgVLNGXB5C5mb_qaaxGs_S-V)
