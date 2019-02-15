@@ -21,5 +21,6 @@
 
 ### Wordpress Boilerplate
 * [Bedrock](https://roots.io/bedrock/)
-
+### Tutorial
+* [WordPress REST API Tutorial (Real Examples) - Youtube](https://www.youtube.com/watch?v=rGObWtjxGBc)
 
