@@ -43,6 +43,7 @@
 * [Learn Vue 2: Step By Step - Laracast](https://laracasts.com/series/learn-vue-2-step-by-step/episodes/1)
 * [https://www.creative-tim.com/product/vue-paper-dashboard](https://cristijora.github.io/vue-paper-dashboard/#/admin/notifications)
 * [Announcing Vuedo - Blog: An open source project built with Laravel and Vue.js.](https://m.dotdev.co/announcing-vuedo-an-open-source-project-built-with-laravel-and-vue-js-84f371409401) 
+* [Material Design Component Framework](https://vuetifyjs.com/en/)
 
 ### VueJs Style Guide
 * [Official Vuejs Style Guide](https://vuejs.org/v2/style-guide/)
@@ -54,6 +55,7 @@
 ### Demo
 * [TodoMVC Example](https://vuejs.org/v2/examples/todomvc.html)
 * [Build an Online Shop with Vue](https://scotch.io/courses/build-an-online-shop-with-vue)
+* [https://github.com/sdras/sample-vue-shop](https://github.com/sdras/sample-vue-shop)
 
 ### Vue note 
 - Computed properties có cơ chế cache khác với methods.
@@ -72,3 +74,6 @@
 ### Nuxt 
 * [Awesome Nuxt](https://github.com/nuxt-community/awesome-nuxt)
 * [Nuxt.js Tutorials | VueJS on Steroids](https://www.youtube.com/playlist?list=PL1jmMFbLDfgVLNGXB5C5mb_qaaxGs_S-V)
+
+### Weex
+* [A rich interaction, lightweight, high performance UI library.](https://alibaba.github.io/weex-ui/#/)
