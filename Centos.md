@@ -23,6 +23,8 @@
 
 ### Issue
 * [Home How To GuideHow to Resolve Another app is currently holding the yum lock; waiting for it to exit… How to Resolve Another app is currently holding the yum lock; waiting for it to exit… ](http://www.ehowstuff.com/how-to-resolve-another-app-is-currently-holding-the-yum-lock-waiting-for-it-to-exit/)
+* [How To Enable Or Disable SELinux In CentOS/RHEL 7](https://www.rootusers.com/how-to-enable-or-disable-selinux-in-centos-rhel-7/)
+
 ### Config var/lib/pgsql/9.4/data/pg_hba.conf: 
 * IPv4 local connections:
 * host    all             all             127.0.0.1/32            ident
