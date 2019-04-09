@@ -38,6 +38,7 @@
 
 
 # Centos 7
+* [How to Enable IPv6 on Droplets](https://www.digitalocean.com/docs/networking/ipv6/how-to/enable/)
 * [How To Install and Use Docker on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-centos-7)
 * [How To Add Swap on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-centos-7)
 
