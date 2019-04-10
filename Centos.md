@@ -71,6 +71,7 @@ $ firewall-cmd --reload
 ***
 * [How To Redirect www to Non-www with Apache on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-redirect-www-to-non-www-with-apache-on-centos-7)
 * [How to install Node.js and npm on CentOS 7](https://www.rosehosting.com/blog/how-to-install-node-js-and-npm-on-centos-7/)
+* [Hướng dẫn kích hoạt Remote Access MySQL](https://hocvps.com/kich-hoat-remote-access-mysql/)
 
 ### VPS 
 * [Hướng dẫn quản lý VPS ở Vultr](https://hocvps.com/huong-dan-quan-ly-vps-o-vultr/)
