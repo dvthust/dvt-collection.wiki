@@ -18,6 +18,7 @@ Laravel
 * [MODULE HOÁ DỰ ÁN DÙNG LARAVEL](https://xivila.com/profile/tbson@gmail.com/blog/212/module-hoa-du-an-dung-laravel/)
 * [Add Laravel to Path on Mac OSX](https://threenine.co.uk/add-laravel-to-path-on-mac-osx/)
 * [LARAVEL 5.5 ON SHARED HOSTING](https://creolab.hr/2017/09/laravel-5-5-on-shared-hosting/)
+* [Understanding and Working with Files in Laravel](https://scotch.io/tutorials/understanding-and-working-with-files-in-laravel)
 
 ### Tut
 * [Custom User Authentication in Laravel](https://phpbits.in/custom-user-authentication-laravel/)
