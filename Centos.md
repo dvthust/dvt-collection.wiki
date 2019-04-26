@@ -20,6 +20,7 @@
 * [Setup Mail Server using Postfix, Dovecot and SquirrelMail in CentOS](https://www.ostechnix.com/setup-mail-server-using-postfixdovecotsquirrelmail-in-centosrhelscientific-linux-6-3-step-by-step/)
 * [Sử dụng file .htaccess để block Bots và ban địa chỉ IP](https://www.haonguyen.com/chia-se/kien-thuc/su-dung-htaccess-de-block-bots-va-ip.html)
 * [Block IP Address](https://htaccessbook.com/block-ip-address/)
+* [Iptables Essentials: Common Firewall Rules and Commands](https://www.digitalocean.com/community/tutorials/iptables-essentials-common-firewall-rules-and-commands)
 
 ### Issue
 * [Home How To GuideHow to Resolve Another app is currently holding the yum lock; waiting for it to exit… How to Resolve Another app is currently holding the yum lock; waiting for it to exit… ](http://www.ehowstuff.com/how-to-resolve-another-app-is-currently-holding-the-yum-lock-waiting-for-it-to-exit/)
