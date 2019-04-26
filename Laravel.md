@@ -30,6 +30,7 @@ Laravel
 * [Laravel 5.5 - create custom 404 error page](http://hdtuto.com/article/laravel-55-create-custom-404-error-page)
 * [Laravel Page View Counter](https://viblo.asia/p/laravel-page-view-counter-3Q75wg275Wb)
 * [Running Laravel Artisan Commands from your Admin Dashboard / GUI](https://www.lukaswhite.com/blog/running-laravel-artisan-commands-your-admin-dashboard-gui)
+* [Laravel CORS Middleware](https://gist.github.com/drewjoh/43ba206c1cde9ace35de154a5c84fc6d)
 
 ##### How To Create Helper Functions in Laravel
 * [How To Create Helper Functions in Laravel](https://medium.com/teknomuslim/how-to-create-helper-functions-in-laravel-d769d12218d4)
