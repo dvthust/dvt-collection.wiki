@@ -9,6 +9,7 @@
 * [Ghi chép về Live stream sử dụng Open sources](https://github.com/hoangdh/ghichep-StreamingVideo)
 * [Hướng Dẫn Sử Dụng VPS Và VPSSIM (A => Z)](https://vpssim.vn/bat-dau-su-dung-vpssim)
 * [CWP – CONTROL PANEL QUẢN TRỊ MÁY CHỦ CHO NEWBIE](https://thachpham.com/tools/cwp-control-panel-quan-tri-may-chu-cho-newbie.html)
+* [Rsync – Công cụ đồng bộ dữ liệu hiệu quả](https://hocvps.com/rsync/)
 
 ### Command
 * uname -a : command will display your Linux system’s OS type. This is the universal command and it will work on almost all Linux/Unix operating systems.
