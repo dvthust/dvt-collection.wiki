@@ -8,6 +8,7 @@
 * [Chống download file video trên web cơ bản bằng HLS, kết hợp với Laravel](https://kipalog.com/posts/Chong-download-file-video-tren-web-co-ban-bang-HLS--ket-hop-voi-Laravel)
 * [Ghi chép về Live stream sử dụng Open sources](https://github.com/hoangdh/ghichep-StreamingVideo)
 * [Hướng Dẫn Sử Dụng VPS Và VPSSIM (A => Z)](https://vpssim.vn/bat-dau-su-dung-vpssim)
+* [CWP – CONTROL PANEL QUẢN TRỊ MÁY CHỦ CHO NEWBIE](https://thachpham.com/tools/cwp-control-panel-quan-tri-may-chu-cho-newbie.html)
 
 ### Command
 * uname -a : command will display your Linux system’s OS type. This is the universal command and it will work on almost all Linux/Unix operating systems.
