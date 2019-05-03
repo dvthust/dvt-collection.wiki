@@ -9,3 +9,5 @@
 #### Note
 * Fix auto increase id duplicate : SELECT setval('collection_records_id_seq', (SELECT MAX(id) FROM collection_records)+1);
 * [Transaction trong SQL](http://vietjack.com/sql/transaction_trong_sql.jsp)
+### Phpmyadmin 
+* Restore large DB: upload on backup folder on vps => mysql => source <path backup.sql>
