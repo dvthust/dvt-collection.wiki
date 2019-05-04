@@ -1,1 +1,2 @@
 * [How to setup or use cookie-free domains](https://www.rankwp.in/4-ways-to-use-cookie-free-domains/)
+* [Redirect non-www to www or www to non-www](https://geekflare.com/redirect-non-www-to-www-non-www/)
