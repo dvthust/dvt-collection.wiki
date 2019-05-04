@@ -1,0 +1,1 @@
+* [How to setup or use cookie-free domains](https://www.rankwp.in/4-ways-to-use-cookie-free-domains/)
