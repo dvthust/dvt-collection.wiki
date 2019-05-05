@@ -9,16 +9,17 @@
 * Cài đặt LAMP (Linux, Apache, MySQL, PHP) : 
 1. Apache: yum -y install httpd
 - Khởi động Apache auto start at system boot: : 
- systemctl start httpd.service 
- systemctl enable httpd.service
+* systemctl start httpd.service 
+* systemctl enable httpd.service
 - Cài đặt firewalld để quản lý tường lửa : 
- yum install firewalld
- systemctl start firewalld
- systemctl enable firewalld 
+* yum install firewalld
+* systemctl start firewalld
+* systemctl enable firewalld 
 - Mở các cổng HTTP (80) và HTTPS (443) trong tường lửa:
-firewall-cmd --permanent --zone=public --add-service=http 
-firewall-cmd --permanent --zone=public --add-service=https
-firewall-cmd --reload
+* firewall-cmd --permanent --zone=public --add-service=http 
+* firewall-cmd --permanent --zone=public --add-service=https
+* firewall-cmd --reload
+
 
 
 
