@@ -39,7 +39,7 @@ Laravel
 * [The Ultimate Like System For Laravel Thanks To Many to Many Polymorphic Relationships](https://mydnic.be/post/the-perfect-like-system-for-laravel)
 
 ### Library - Package
-* [A Hashids bridge for Laravel ](https://github.com/vinkla/laravel-hashids)
+* [Optimus id transformation](https://github.com/jenssegers/optimus)
 * [https://github.com/nahid/talk](Talk is a Laravel 5 based realtime users messaging and chatting system)
 * [A small PHP library to generate YouTube-like ids from numbers. Use it when you don't want to expose your database ids to the user.](https://github.com/ivanakimov/hashids.php)
 * [Id obfuscation based on Knuth's multiplicative hashing method for PHP](https://github.com/jenssegers/optimus)
