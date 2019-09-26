@@ -2,6 +2,8 @@
 * [Docker for Beginners](https://dzone.com/articles/part-4-docker-images-in-more-details)
 * [How To Setup Laravel In Docker Container](https://appdividend.com/2018/04/12/how-to-setup-laravel-in-docker-container/) - [Laradock ](http://laradock.io/)
 * [Find the dependent child images on Docker](https://gist.github.com/Siva-Charan/db7bd84ad2ca2b0779d87a75e6bb4176)
+* [Cài đặt dự án Laravel với laradock](https://viblo.asia/p/docker-cai-dat-du-an-laravel-voi-laradock-gDVK293e5Lj)
+* [Xây dựng môi trường Production với Laradock](https://viblo.asia/p/docker-xay-dung-moi-truong-production-voi-laradock-L4x5xE8gKBM)
 
 ### Tips & Tricks
 * Setup Laradock for multi project : Đổi các file conf trong nginx/sites, mặc định thư mục /var/www của các file conf trong nginx/sites sẽ trỏ tới thư mục chứa laradock repository, chú ý đổi đoạn root cho phù hợp.
