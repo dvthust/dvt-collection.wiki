@@ -5,6 +5,7 @@
 * [Cài đặt dự án Laravel với laradock](https://viblo.asia/p/docker-cai-dat-du-an-laravel-voi-laradock-gDVK293e5Lj)
 * [Xây dựng môi trường Production với Laradock](https://viblo.asia/p/docker-xay-dung-moi-truong-production-voi-laradock-L4x5xE8gKBM)
 * [How to Enable SSH as root on AWS Ubuntu Instance](https://tecadmin.net/how-to-enable-ssh-as-root-on-aws-ubuntu-instance/)
+* [Triển khai dự án laravel với laradock](https://techblog.vn/trien-khai-du-an-laravel-voi-laradock-p3)
 
 ### Tips & Tricks
 * Setup Laradock for multi project : Đổi các file conf trong nginx/sites, mặc định thư mục /var/www của các file conf trong nginx/sites sẽ trỏ tới thư mục chứa laradock repository, chú ý đổi đoạn root cho phù hợp.
